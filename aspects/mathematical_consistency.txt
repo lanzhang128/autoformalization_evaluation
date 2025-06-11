@@ -1,0 +1,1 @@
+Does the formalized code accurately represent mathematical objects and operations present in the natural language statement?

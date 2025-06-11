@@ -1,0 +1,1 @@
+Are the \emph{types of variables and expressions} in the formalized code \emph{correctly and consistently assigned}, in accordance with the rules of the relevant formal language?

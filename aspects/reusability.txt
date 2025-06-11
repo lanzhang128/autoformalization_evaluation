@@ -1,0 +1,1 @@
+Is the formalized code modular and general enough to be reused across different formalizations or contexts?

@@ -1,0 +1,1 @@
+Are all \emph{mathematical constants} mentioned in the natural language statement, such as 1, $\frac{2}{3}$, $\pi$, $e$, are properly included in the formalized code?

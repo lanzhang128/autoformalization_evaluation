@@ -1,0 +1,1 @@
+Is the formalized code \emph{internally coherent and contains no contradictions} under the logical rules of the relevant formal system?

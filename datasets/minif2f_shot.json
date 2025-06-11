@@ -1,0 +1,58 @@
+{
+    "0": {
+        "id": 0,
+        "source": "aimeII_2001_p3",
+        "latex": "Given that\n\n$$\n\\begin{align*}x_{1}&=211,\\\\\nx_{2}&=375,\\\\\nx_{3}&=420,\\\\\nx_{4}&=523,\\ \\text{and}\\\\\nx_{n}&=x_{n-1}-x_{n-2}+x_{n-3}-x_{n-4}\\ \\text{when}\\ n\\geq5, \\end{align*}\n$$\n\nfind the value of $x_{531}+x_{753}+x_{975}$. Show that it is 898.",
+        "isabelle": "theory aimeII_2001_p3 imports\n  Complex_Main\nbegin\n\ntheorem aimeII_2001_p3:\n  fixes x :: \"nat \\<Rightarrow> int\"\n  assumes h0 : \"x 1 = 211\"\n    and h1 : \"x 2 = 375\"\n    and h2 : \"x 3 = 420\"\n    and h3 : \"x 4 = 523\"\n    and h4 : \"\\<And>(n::nat). ((n\\<ge>5) \\<Longrightarrow> (x n = x (n-1) - x (n-2) + x (n-3) - x (n-4)))\"\n  shows \"x 531 + x 753 + x 975 = 898\"\n  sorry\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem aimeII_2001_p3\n  (x : ℕ → ℤ)\n  (h₀ : x 1 = 211)\n  (h₂ : x 2 = 375)\n  (h₃ : x 3 = 420)\n  (h₄ : x 4 = 523)\n  (h₆ : ∀ n ≥ 5, x n = x (n - 1) - x (n - 2) + x (n - 3) - x (n - 4)) :\n  x 531 + x 753 + x 975 = 898 := sorry"
+    },
+    "15": {
+        "id": 15,
+        "source": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+        "latex": "Show that for any complex number $x$, $x^2 + 49 = (x + 7i)(x - 7i)$.",
+        "isabelle": "theory algebra_2complexrootspoly_xsqp49eqxp7itxpn7i imports\n  Complex_Main\nbegin\n\ntheorem algebra_2complexrootspoly_xsqp49eqxp7itxpn7i:\n  fixes x :: complex\n  shows \"x^2 + 49 = (x + 7 * \\<i>) * (x - 7 * \\<i>)\"\n  sorry\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem algebra_2complexrootspoly_xsqp49eqxp7itxpn7i\n  (x : ℂ) :\n  x^2 + 49 = (x + (7 * Complex.I)) * (x + (-7 * Complex.I)) := sorry"
+    },
+    "33": {
+        "id": 33,
+        "source": "amc12a_2002_p1",
+        "latex": "Compute the sum of all the roots of\n$(2x+3)(x-4)+(2x+3)(x-6)=0 $\n\n$ \\textbf{(A) } \\frac{7}{2}\\qquad \\textbf{(B) } 4\\qquad \\textbf{(C) } 5\\qquad \\textbf{(D) } 7\\qquad \\textbf{(E) } 13 $ Show that it is \\textbf{(A) }7/2.",
+        "isabelle": "theory amc12a_2002_p1 imports\n  Complex_Main\n  \"HOL-Computational_Algebra.Computational_Algebra\"\n  \nbegin\n\ntheorem amc12a_2002_p1:\n  fixes f::\"complex \\<Rightarrow> complex\"\n  assumes \"\\<forall> x. f x = (2 * x + 3) * (x - 4) + (2 * x + 3) * (x - 6)\"\n  shows \"(\\<Sum> y \\<in> f -` {0}. y) = 7/2\"\n  sorry\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem amc12a_2002_p1\n  (f : ℂ → ℂ)\n  (h₀ : ∀ x, f x = (2 * x + 3) * (x - 4) + (2 * x + 3) * (x - 6))\n  (h₁ : Fintype (f ⁻¹' {0})) :\n  ∑ y in (f⁻¹' {0}).toFinset, y = 7 / 2 := sorry"
+    },
+    "78": {
+        "id": 78,
+        "source": "imo_1961_p1",
+        "latex": "(''Hungary'')\nSolve the system of equations:\n\n<center>\n$\n\\begin{matrix}\n\\quad x + y + z \\!\\!\\! &= a \\; \\, \\\\\nx^2 +y^2+z^2 \\!\\!\\! &=b^2 \\\\\n\\qquad \\qquad xy \\!\\!\\!  &= z^2\n\\end{matrix}\n$\n</center>\n\nwhere $a $ and $b $ are constants.  Give the conditions that $a $ and $b $ must satisfy so that $x, y, z $ (the solutions of the system) are distinct positive numbers.",
+        "isabelle": "theory imo_1961_p1 imports\nComplex_Main\n\nbegin\n\ntheorem imo_1961_p1:\n  fixes x y z a b :: real\n  assumes h0 : \"0 < x \\<and> 0 < y \\<and> 0 < z\"\n    and h1 : \"x \\<noteq> y\"\n    and h2 : \"y \\<noteq> z\"\n    and h3 : \"z \\<noteq> x\"\n    and h4 : \"x + y + z = a\"\n    and h5 : \"x^2 + y^2 + z^2 = b^2\"\n    and h6 : \"x * y = z^2\"\n  shows \"0<a \\<and> b^2 < a^2 \\<and> a^2 < 3*b^2\"\n  sorry\n\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem imo_1961_p1\n  (x y z a b : ℝ)\n  (h₀ : 0 < x ∧ 0 < y ∧ 0 < z)\n  (h₁ : x ≠ y)\n  (h₂ : y ≠ z)\n  (h₃ : z ≠ x)\n  (h₄ : x + y + z = a)\n  (h₅ : x^2 + y^2 + z^2 = b^2)\n  (h₆ : x * y = z^2) :\n  0 < a ∧ b^2 < a^2 ∧ a^2 < 3 * b^2 := sorry"
+    },
+    "98": {
+        "id": 98,
+        "source": "induction_divisibility_3div2tooddnp1",
+        "latex": "For a natural number $n$, show that $3 \\mid (2^{2n+1}+1)$.",
+        "isabelle": "theory induction_divisibility_3div2tooddnp1\n imports\n  Complex_Main\nbegin\n\ntheorem induction_divisibility_3div2tooddnp1:\n  fixes n ::nat\n  shows \"(3::nat) dvd (2^(2 * n + 1) + 1)\"\nsorry\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem induction_divisibility_3div2tooddnp1\n  (n : ℕ) :\n  3 ∣ (2^(2 * n + 1) + 1) := sorry"
+    },
+    "106": {
+        "id": 106,
+        "source": "mathd_algebra_10",
+        "latex": "What is the positive difference between $120\\%$ of 30 and $130\\%$ of 20? Show that it is 10.",
+        "isabelle": "theory mathd_algebra_10 imports\nComplex_Main\n\nbegin\n\ntheorem mathd_algebra_10:\n  \"abs ((120::real) / 100 * 30 - 130 / 100 * 20) = 10\"\n  by eval\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem mathd_algebra_10 :\n  abs ((120 : ℝ)/100 * 30 - 130/100 * 20) = 10 := sorry"
+    },
+    "176": {
+        "id": 176,
+        "source": "mathd_numbertheory_101",
+        "latex": "Find the modulo 4 residue of $17 \\cdot 18$. Show that it is 2.",
+        "isabelle": "theory mathd_numbertheory_101 imports\n  Complex_Main\nbegin\n\ntheorem mathd_numbertheory_101:\n  \"(17 * 18) mod 4 = (2::nat)\"\n  by eval\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem mathd_numbertheory_101 :\n  (17 * 18) % 4 = 2 := sorry"
+    },
+    "236": {
+        "id": 236,
+        "source": "numbertheory_2dvd4expn",
+        "latex": "Show that for any positive integer $n$, $2$ divides $4^n$.",
+        "isabelle": "theory numbertheory_2dvd4expn imports\nComplex_Main\n\nbegin\n\ntheorem numbertheory_2dvd4expn:\n  fixes n :: nat\n  assumes h0 : \"n \\<noteq> 0\"\n  shows \"(2::nat) dvd 4^n\"\n  sorry\n\n\nend",
+        "lean4": "import Mathlib\n\nopen BigOperators Real Nat Topology\n\ntheorem numbertheory_2dvd4expn\n  (n : ℕ)\n  (h₀ : n ≠ 0) :\n  2 ∣ 4^n := sorry"
+    }
+}

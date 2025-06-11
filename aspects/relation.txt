@@ -1,0 +1,1 @@
+Are the \emph{logical and mathematical relationships between propositions} in the natural language statement preserved in the formalized code?

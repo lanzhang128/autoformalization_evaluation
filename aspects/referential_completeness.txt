@@ -1,0 +1,1 @@
+Are \emph{all symbols and terms} used in the formalized code \emph{properly defined or imported}, ensuing that nothing is left undefined or unreferenced?
