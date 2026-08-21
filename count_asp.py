@@ -3,7 +3,7 @@ import argparse
 
 from tqdm import tqdm
 
-from utils import judge_value
+from correlation import judge_value
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='count semantic')

@@ -2,7 +2,7 @@ import os
 import json
 import argparse
 import numpy as np
-from utils import judge_value
+from correlation import judge_value
 from tqdm import tqdm
 
 from nltk.translate.bleu_score import corpus_bleu
@@ -97,7 +97,7 @@ if __name__ == '__main__':
                 else:
                     metrics[a].append(0)
 
-    w = np.array([0.25, 0.19, 0.32, 0.24])
+    w = np.array([0.25, 0.25, 0.25, 0.25])
     X = []
     for a in aspects:
         X.append(metrics[a])

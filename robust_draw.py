@@ -1,7 +1,7 @@
 import os
 import json
 import numpy as np
-from utils import judge_value
+from correlation import judge_value
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MultipleLocator
 
@@ -48,7 +48,7 @@ if __name__ == '__main__':
                         else:
                             metrics[i][t][a].append(0)
 
-    w = np.array([0.25, 0.19, 0.32, 0.24])
+    w = np.array([0.25, 0.25, 0.25, 0.25])
     for i in range(3):
         for t in [0.2, 0.4, 0.6, 0.8, 1.0]:
             X = []
@@ -61,7 +61,7 @@ if __name__ == '__main__':
 
     plt.rcParams['font.family'] = 'Times New Roman'
     plt.rcParams['font.size'] = 40
-    fig, ax = plt.subplots(figsize=(16, 10))
+    fig, ax = plt.subplots(figsize=(16, 8))
     colors = ['blue', 'green', 'red', 'orange', 'purple']
     aspects = ['LP', 'MC', 'FQ','OA']
 
@@ -85,5 +85,5 @@ if __name__ == '__main__':
         ax.grid(axis='y', linestyle='--', dashes=[10, 10])
     ax.legend(markerscale=1.0, loc='upper center', ncols=len(aspects), fontsize=40)
     plt.tight_layout(pad=0.0)
-    plt.savefig(f'robust.pdf')
+    plt.savefig(f'figures/robust.pdf')
     plt.close()
