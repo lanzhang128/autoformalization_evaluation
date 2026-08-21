@@ -1,0 +1,34 @@
+FL1:
+import Mathlib
+
+open Function Fintype Subgroup
+
+theorem exercise_11_4_1c {G : Type*} [Group G] [Fintype G]
+  (hG : card G = p * m) (hp : Fact p.Prime) (hH : IsNormal H)
+  (hH_order : card H = p) :
+  Characteristic G H :=sorry
+
+
+FL2:
+import Mathlib.GroupTheory.OrderOfElement
+import Mathlib.GroupTheory.Sylow
+import Mathlib.GroupTheory.Subgroup.Basic
+import Mathlib.GroupTheory.Subgroup.Characteristic
+
+variable {G : Type*} [Group G] {p m : ℕ} (hp : Nat.Prime p) (hG : Fintype G) (hG_order : Fintype.card G = p * m) (hpm : ¬ p ∣ m)
+variable (H : Subgroup G) (hHn : H.Normal) (hH : Fintype.card H = p)
+
+theorem normal_subgroup_order_p_characteristic : Subgroup.Characteristic H :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+theorem exercise_2_5_30 {G : Type*} [Group G] [Fintype G]
+  {p m : ℕ} (hp : Nat.Prime p) (hp1 : ¬ p ∣ m) (hG : card G = p*m)
+  {H : Subgroup G} [Fintype H] [H.Normal] (hH : card H = p):
+  Subgroup.Characteristic H :=sorry

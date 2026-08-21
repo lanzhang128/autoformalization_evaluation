@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [6, 4]
+errors details: ["Error on line 6, start column 19, end column 24: unknown identifier 'range'", 'Error on line 4, start column 4, end column 5: fail to show termination for\n  a\nwith errors\nfailed to infer structural recursion:\nCannot use parameter #1:\n  failed to eliminate recursive application\n    a (k + 1)\n\n\nfailed to prove termination, possible solutions:\n  - Use `have`-expressions to prove the remaining goals\n  - Use `termination_by` to specify a different well-founded relation\n  - Use `decreasing_by` to specify your own tactic for discharging this kind of goal\nn k : ℕ\n⊢ k < n']
+lean inference time: 4.28s

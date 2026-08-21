@@ -1,0 +1,30 @@
+FL1:
+import Mathlib.Algebra.Group.Basic
+
+theorem group_of_cube_and_fifth_powers_is_abelian
+  (G : Type*) [Group G]
+  (h3 : ∀ a b : G, (a * b)^3 = a^3 * b^3)
+  (h5 : ∀ a b : G, (a * b)^5 = a^5 * b^5) :
+  ∀ a b : G, a * b = b * a :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+def exercise_2_2_5 {G : Type*} [Group G]
+  (h : ∀ (a b : G), (a * b) ^ 3 = a ^ 3 * b ^ 3 ∧ (a * b) ^ 5 = a ^ 5 * b ^ 5) :
+  CommGroup G :=sorry
+
+FL3:
+import Mathlib
+
+open Group
+
+theorem exercise_1_1_26 {G : Type*} [Group G]
+  (h3 : ∀ a b : G, (a * b) ^ 3 = a ^ 3 * b ^ 3)
+  (h5 : ∀ a b : G, (a * b) ^ 5 = a ^ 5 * b ^ 5) :
+  ∀ a b : G, a * b = b * a :=sorry

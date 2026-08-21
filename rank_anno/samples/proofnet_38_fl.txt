@@ -1,0 +1,34 @@
+FL1:
+import Topology.Bases
+import Topology.Separation
+
+theorem countable_dense_disjoint_open_countable
+  {X : Type*} [TopologicalSpace X]
+  (h : ∃ D : Set X, D.Countable ∧ Dense D)
+  (A : Set (Set X)) (hA : ∀ U ∈ A, IsOpen U)
+  (h_disj : ∀ U V ∈ A, U ≠ V → Disjoint U V) :
+  A.Countable :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_30_13 {X : Type*} [TopologicalSpace X]
+  (h : ∃ (s : Set X), Countable s ∧ Dense s) (U : Set (Set X))
+  (hU : ∀ (x y : Set X), x ∈ U → y ∈ U → x ≠ y → x ∩ y = ∅) :
+  Countable U :=sorry
+
+FL3:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_28_1 {X : Type*} [TopologicalSpace X]
+  (D : Set X) (hD : Dense D) (hD_countable : D.Countable)
+  (U : Set (Set X)) (hU : Disjoint U) (hU_open : ∀ u ∈ U, IsOpen u) :
+  U.Countable :=sorry

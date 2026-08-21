@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [7]
+errors details: ['Error on line 7, start column 0, end column 37: missing cases:\nzero']
+lean inference time: 1.59s

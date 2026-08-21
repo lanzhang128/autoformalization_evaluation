@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 8]
+errors details: ["Error on line 5, start offset 39, end offset 44: Type unification failed: No type arity nat :: inverse\n\nFailed to meet type constraint:\n\nTerm:  \\<lambda>k. 8 / 15 < n / (n + k) \\<and> n / (n + k) < 7 / 13 :: ??'b \\<Rightarrow> bool\nType:  nat \\<Rightarrow> ??'a\n", 'Error on line 8, start offset 176, end offset 181: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 1.48s

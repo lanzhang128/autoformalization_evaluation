@@ -1,0 +1,506 @@
+{
+    "minif2f": [
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        }
+    ],
+    "proofnet": [
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "qwen-2.5",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "qwen-2.5",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "gpt-4.1",
+            "fl_2": "human",
+            "fl_3": "qwen-2.5"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "gpt-4.1",
+            "fl_3": "human"
+        },
+        {
+            "fl_1": "qwen-2.5",
+            "fl_2": "human",
+            "fl_3": "gpt-4.1"
+        },
+        {
+            "fl_1": "human",
+            "fl_2": "gpt-4.1",
+            "fl_3": "qwen-2.5"
+        }
+    ]
+}

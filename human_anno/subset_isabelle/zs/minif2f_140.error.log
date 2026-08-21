@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5]
+errors details: ['Error on line 5, start offset 49, end offset 59: Type unification failed: Clash of types "_ \\<Rightarrow> _" and "_ set"\n\nType error in application: operator not of function type\n\nOperator:  \\<rat> :: ??\'a set\nOperand:   x :: real\n\nCoercion Inference:\n\nLocal coercion insertion on the operator failed:\nNo complex coercion from "set" to "fun"']
+isabelle inference time: 0.63s

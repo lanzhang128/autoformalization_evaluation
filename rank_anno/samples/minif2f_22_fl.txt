@@ -1,0 +1,42 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem imo_1967_p3
+  (k m n : ℕ)
+  (c : ℕ → ℕ)
+  (h₀ : 0 < k ∧ 0 < m ∧ 0 < n)
+  (h₁ : ∀ s, c s = s * (s + 1))
+  (h₂ : Nat.Prime (k + m + 1))
+  (h₃ : n + 1 < k + m + 1) :
+  (∏ i in Finset.Icc 1 n, c i) ∣ (∏ i in Finset.Icc 1 n, (c (m + i) - c k)) := sorry
+
+FL2:
+import Mathlib.Data.Nat.Prime
+import Mathlib.Data.Nat.Basic
+
+open Nat
+
+theorem product_c_divides
+  (k m n : ℕ)
+  (hprime : Nat.Prime (m + k + 1))
+  (hgt : m + k + 1 > n + 1) :
+  let c := λ s : ℕ, s * (s + 1)
+  ∃ d : ℕ, (∏ i in Finset.range n, c (m + 1 + i) - c k) = d * (∏ i in Finset.range n, c (1 + i)) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_product_divisibility
+  (k m n : ℕ)
+  (h₀ : Prime (m + k + 1))
+  (h₁ : m + k + 1 > n + 1) :
+  (∏ i in Finset.range (n + 1), (c_i - c_k) % c_i = 0 := sorry
+where
+  c : ℕ → ℕ
+  c s := s * (s + 1)

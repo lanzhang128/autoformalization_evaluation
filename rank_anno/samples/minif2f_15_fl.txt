@@ -1,0 +1,39 @@
+FL1:
+import Mathlib.Data.Real.Basic
+
+theorem fg_eq_gf_solution :
+  let f : ℝ → ℝ := fun x => x + 2
+  let g : ℝ → ℝ := fun x => x^2
+  ∃! x : ℝ, f (g x) = g (f x) ∧ x = -1/2 :=
+by
+  sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_algebra_132
+  (x : ℝ)
+  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = x + 2)
+  (h₁ : ∀ x, g x = x^2)
+  (h₂ : f (g x) = g (f x)) :
+  x = - 1/2 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem function_composition_eq
+  (x : ℚ)
+  (h₀ : x ≠ -1/2) :
+  f (g x) = g (f x) ↔ x = -1/2 := sorry
+where
+f : ℚ → ℚ
+f x := x + 2
+
+g : ℚ → ℚ
+g x := x ^ 2

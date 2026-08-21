@@ -1,0 +1,41 @@
+FL1:
+import Mathlib
+
+open Real LinearAlgebra
+
+variables {k : Type*} [Fintype k] [AddCommGroup (ℝ^k)] [Module ℝ (ℝ^k)]
+
+theorem exercise_1_5 (a b : ℝ^k) :
+  ∃ (c : ℝ^k) (r : ℝ), 0 < r ∧ ∀ x : ℝ^k, |x - a| = 2 * |x - b ↔ |x - c| = r ∧ 3 * c = 4 * b - a ∧ 3 * r = 2 * |b - a| :=sorry
+
+
+FL2:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_1_19
+  (n : ℕ)
+  (a b c x : EuclideanSpace ℝ (Fin n))
+  (r : ℝ)
+  (h₁ : r > 0)
+  (h₂ : 3 • c = 4 • b - a)
+  (h₃ : 3 * r = 2 * ‖x - b‖)
+  : ‖x - a‖ = 2 * ‖x - b‖ ↔ ‖x - c‖ = r :=sorry
+
+FL3:
+import Mathlib.Data.Real.Basic
+import Mathlib.Analysis.NormedSpace.EuclideanDist
+
+open Real
+
+variable {k : Type*} [Fintype k] [DecidableEq k] [NormedAddCommGroup (k → ℝ)] [InnerProductSpace ℝ (k → ℝ)]
+
+theorem exists_c_r_eq_sphere
+  (a b : k → ℝ) :
+  ∃ (c : k → ℝ) (r : ℝ), 0 < r ∧
+    (∀ x : k → ℝ, ‖x - a‖ = 2 * ‖x - b‖ ↔ ‖x - c‖ = r)
+    ∧ 3 • c = 4 • b - a
+    ∧ 3 * r = 2 * ‖b - a‖ :=
+sorry

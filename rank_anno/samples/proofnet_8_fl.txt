@@ -1,0 +1,25 @@
+FL1:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_3_1_3a {A : Type*} [CommGroup A] (B : Subgroup A) :
+  ∀ a b : A ⧸ B, a*b = b*a :=sorry
+
+FL2:
+import Mathlib.GroupTheory.QuotientGroup
+
+variable {A : Type*} [AddCommGroup A] (B : AddSubgroup A)
+
+theorem quotient_is_abelian : AddCommGroup (A ⧸ B) :=
+by infer_instance
+
+
+FL3:
+import Mathlib
+
+open AddMonoid QuotientAddMonoid
+
+theorem exercise_1_1_28 {A : Type*} [AddCommGroup A] {B : Set A} (hB : IsSubgroup B) :
+  AddCommGroup (QuotientAddMonoid B) :=sorry

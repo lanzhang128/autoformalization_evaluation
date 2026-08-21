@@ -1,0 +1,31 @@
+FL1:
+import Mathlib.Data.Real.Logarithm
+
+theorem ab_log_eq_512
+  (a b : ℝ)
+  (h1 : Real.log a / Real.log 8 + 2 * Real.log b / Real.log 4 = 5)
+  (h2 : Real.log b / Real.log 8 + 2 * Real.log a / Real.log 4 = 7) :
+  a * b = 512 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem aime_1984_p5 (a b : ℕ) (h₀ : Real.logb 8 a + Real.logb 4 (b ^ 2) = 5)
+    (h₁ : Real.logb 8 b + Real.logb 4 (a ^ 2) = 7) : a * b = 512 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem logarithm_system
+  (a b : ℝ)
+  (h₀ : a > 0)
+  (h₁ : b > 0)
+  (h₂ : log 8 a + log 4 b^2 = 5)
+  (h₃ : log 8 b + log 4 a^2 = 7) :
+  a * b = 512 := sorry

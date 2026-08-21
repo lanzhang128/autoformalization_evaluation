@@ -1,0 +1,30 @@
+FL1:
+import Mathlib.Topology.Order
+
+variable {X Y : Type*} [TopologicalSpace X] [Preorder Y] [TopologicalSpace Y] [OrderTopology Y]
+
+theorem continuous_min_of_continuous {f g : X → Y} (hf : Continuous f) (hg : Continuous g) :
+  Continuous (λ x, min (f x) (g x)) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Function Filter Topology OrderTopology
+
+theorem exercise_23_1 {X Y : Type*} [OrderTopology Y] (f g : X → Y)
+  (hf : Continuous f) (hg : Continuous g) :
+  Continuous (λ x, min (f x) (g x)) :=sorry
+
+
+FL3:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_18_8b {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]
+  [LinearOrder Y] [OrderTopology Y] {f g : X → Y}
+  (hf : Continuous f) (hg : Continuous g) :
+  Continuous (λ x => min (f x) (g x)) :=sorry

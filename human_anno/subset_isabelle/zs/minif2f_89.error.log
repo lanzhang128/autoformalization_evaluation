@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 9]
+errors details: ['Error on line 5, start offset 40, end offset 45: Inner syntax error\\<^here>\nFailed to parse prop', 'Error on line 9, start offset 209, end offset 214: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 0.43s

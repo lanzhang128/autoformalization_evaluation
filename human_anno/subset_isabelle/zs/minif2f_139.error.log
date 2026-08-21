@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4, 8]
+errors details: ['Error on line 4, start offset 40, end offset 47: Undefined type name: "real"\\<^here>', 'Error on line 8, start offset 230, end offset 235: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 2.26s

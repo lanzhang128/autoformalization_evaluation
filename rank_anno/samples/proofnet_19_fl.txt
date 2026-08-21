@@ -1,0 +1,41 @@
+FL1:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_4_6
+  (f : ℝ → ℝ)
+  (E : Set ℝ)
+  (G : Set (ℝ × ℝ))
+  (h₁ : IsCompact E)
+  (h₂ : G = {(x, f x) | x ∈ E})
+  : ContinuousOn f E ↔ IsCompact G :=sorry
+
+FL2:
+import Mathlib
+
+open Function Set TopologicalSpace
+
+theorem exercise_1_3_18 {E : Set ℝ} {f : E → ℝ}
+  (hE : CompactSpace E) :
+  Continuous f ↔ CompactSpace (Set.prod E (f '' E)) :=sorry
+
+
+FL3:
+import Mathlib.Topology.Basic
+import Mathlib.Topology.ContinuousFunction.Basic
+import Mathlib.Topology.SubsetProperties
+
+open Set
+
+variable {E : Type*} [TopologicalSpace E]
+variable {F : Type*} [TopologicalSpace F]
+
+def graph (f : E → F) (E' : Set E) : Set (E × F) := {p | ∃ x ∈ E', p = (x, f x)}
+
+theorem continuous_iff_graph_compact
+  {E : Type*} [TopologicalSpace E] [CompactSpace E]
+  {f : E → ℝ} :
+  ContinuousOn f univ ↔ IsCompact (graph f univ) :=
+sorry

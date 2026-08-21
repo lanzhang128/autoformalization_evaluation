@@ -1,0 +1,34 @@
+FL1:
+import Mathlib
+
+open Function Set
+
+namespace GroupTheory
+
+variable {G K H : Type*} [Group G] [Subgroup K G] [Subgroup H K]
+
+theorem exercise_1_2_18 :
+  Index G H = Index G K * Index K H :=sorry
+
+end GroupTheory
+
+
+FL2:
+import Mathlib.GroupTheory.Index
+
+variable {G : Type*} [Group G] (H K : Subgroup G) (hHK : H ≤ K)
+
+theorem index_mul_index_eq_index (hHK : H ≤ K) : 
+  Subgroup.index H * Subgroup.index K = Subgroup.index H :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_3_2_11 {G : Type*} [Group G] {H K : Subgroup G}
+  (hHK : H ≤ K) :
+  H.index = K.index * H.relindex K :=sorry

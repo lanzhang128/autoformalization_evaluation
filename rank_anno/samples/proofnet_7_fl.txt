@@ -1,0 +1,31 @@
+FL1:
+import Mathlib.Data.Polynomial.Basic
+import Mathlib.Data.Polynomial.Eval
+import Mathlib.RingTheory.Polynomial.Basic
+
+open Polynomial
+
+theorem irreducible_poly :
+  Irreducible (X^6 + 30*X^5 - 15*X^3 + 6*X - 120 : Polynomial ℤ) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd
+open scoped BigOperators
+
+theorem exercise_11_4_1c {R : Type*} [IntegralDomain R] [IsDomain R]
+  (hR : R = ℤ) :
+  Irreducible (120 - 15 * X^3 + 30 * X^5 + X^6 : Polynomial R) :=sorry
+
+
+FL3:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_9_4_2b : Irreducible
+  (X^6 + 30*X^5 - 15*X^3 + 6*X - 120 : Polynomial ℤ) :=sorry

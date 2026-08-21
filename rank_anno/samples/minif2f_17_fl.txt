@@ -1,0 +1,28 @@
+FL1:
+import Mathlib.Data.Real.Basic
+
+theorem min_value_xy1_sq_xy_sq :
+  ∃ x y : ℝ, (xy - 1)^2 + (x + y)^2 = 1 ∧
+    ∀ a b : ℝ, (a * b - 1)^2 + (a + b)^2 ≥ 1 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc10a_2001_p24
+  (x y : ℝ) :
+  (min (by simp [pow_two] : (x * y - 1) ^ 2 + (x + y) ^ 2 ≤ 1)
+   (by simp [pow_two] : (x * y - 1) ^ 2 + (x + y) ^ 2 = 1)) := sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc12a_2021_p7
+  (x y : ℝ) :
+  1 ≤ ((x * y) - 1)^2 + (x + y)^2 := sorry

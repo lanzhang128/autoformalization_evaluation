@@ -1,0 +1,36 @@
+FL1:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+def countably_compact (X : Type*) [TopologicalSpace X] :=
+  ∀ U : ℕ → Set X,
+  (∀ i, IsOpen (U i)) ∧ ((univ : Set X) ⊆ ⋃ i, U i) →
+  (∃ t : Finset ℕ, (univ : Set X) ⊆ ⋃ i ∈ t, U i)
+
+theorem exercise_28_5
+  (X : Type*) [TopologicalSpace X] :
+  countably_compact X ↔ ∀ (C : ℕ → Set X), (∀ n, IsClosed (C n)) ∧
+  (∀ n, C n ≠ ∅) ∧ (∀ n, C n ⊆ C (n + 1)) → ∃ x, ∀ n, x ∈ C n :=sorry
+
+FL2:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_28_1 {X : Type*} [TopologicalSpace X] :
+  CountablyCompact X ↔ ∀ (Cs : ℕ → Set X), (∀ n, IsClosed (Cs n)) → (∀ n, Cs n ≠ ∅) → Cs 0 ≠ ∅ ∧ (∀ n, Cs n ⊆ Cs (n+1)) → Cs 0 ∩ ⋂ i, Cs i ≠ ∅ :=sorry
+
+
+FL3:
+import Mathlib.Topology.Bases
+import Mathlib.Topology.Separation
+
+variable {X : Type*} [TopologicalSpace X]
+
+theorem countably_compact_iff_nested_closed_inter_nonempty :
+  (∀ (U : Set (Set X)), U.Countable → (⋃₀ U = Set.univ) → ∃ F : Finset (Set X), (⋃₀ (F : Set (Set X))) = Set.univ ∧ F ⊆ U) ↔
+  (∀ (C : ℕ → Set X), (∀ n, IsClosed (C n)) → (∀ n, C n.Nonempty) → (∀ n, C (n + 1) ⊆ C n) → (⋂ n, C n).Nonempty) :=
+sorry

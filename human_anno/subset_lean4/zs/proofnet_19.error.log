@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5]
+errors details: ["Error on line 5, start column 26, end column 28: unexpected token '|'; expected term"]
+lean inference time: 1.48s

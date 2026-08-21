@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 5, 5, 8, 8, 8]
+errors details: ["Error on line 5, start column 5, end column 13: unknown identifier 'Rational'", "Error on line 5, start column 22, end column 33: unknown constant 'Int.floor'", "Error on line 5, start column 41, end column 51: unknown constant 'Int.ceil'", "Error on line 8, start column 5, end column 19: unknown constant 'Real.cbrt'", "Error on line 8, start column 27, end column 34: unknown constant 'Real.pi'", "Error on line 8, start column 41, end column 53: unknown constant 'Real.sqrt'"]
+lean inference time: 1.51s

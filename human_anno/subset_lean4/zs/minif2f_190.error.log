@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4]
+errors details: ['Error on line 4, start column 0, end column 11: unsolved goals\n⊢ False']
+lean inference time: 4.08s

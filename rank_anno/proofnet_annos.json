@@ -1,0 +1,3465 @@
+{
+    "0": {
+        "nl": "A uniformly continuous function of a uniformly continuous function is uniformly continuous.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_4_12\n  {α β γ : Type*} [UniformSpace α] [UniformSpace β] [UniformSpace γ]\n  {f : α → β} {g : β → γ}\n  (hf : UniformContinuous f) (hg : UniformContinuous g) :\n  UniformContinuous (g ∘ f) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.UniformSpace.UniformConvergence\n\ntheorem uniformContinuous.comp {α β γ : Type*} [UniformSpace α] [UniformSpace β] [UniformSpace γ]\n  {f : β → γ} {g : α → β} (hf : UniformContinuous f) (hg : UniformContinuous g) :\n  UniformContinuous (f ∘ g) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function\n\ntheorem exercise_7_4_1 {α β γ : Type*} [MetricSpace α] [MetricSpace β] [MetricSpace γ]\n  (f : α → β) (g : β → γ) (hf : UniformlyContinuous f) (hg : UniformlyContinuous g) :\n  UniformlyContinuous (g ∘ f) :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 32, end column 53: function expected at\n  UniformlyContinuous\nterm has type\n  ?m.29",
+                    "Error on line 6, start column 61, end column 82: function expected at\n  UniformlyContinuous\nterm has type\n  ?m.29",
+                    "Error on line 7, start column 2, end column 29: function expected at\n  UniformlyContinuous\nterm has type\n  ?m.29"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "1": {
+        "nl": "Let $H \\leq K \\leq G$. Prove that $|G: H|=|G: K| \\cdot|K: H|$ (do not assume $G$ is finite).",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_3_2_11 {G : Type*} [Group G] {H K : Subgroup G}\n  (hHK : H ≤ K) :\n  H.index = K.index * H.relindex K :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.Index\n\nvariable {G : Type*} [Group G] (H K : Subgroup G) (hHK : H ≤ K)\n\ntheorem index_mul_index_eq_index (hHK : H ≤ K) : \n  Subgroup.index H * Subgroup.index K = Subgroup.index H :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Set\n\nnamespace GroupTheory\n\nvariable {G K H : Type*} [Group G] [Subgroup K G] [Subgroup H K]\n\ntheorem exercise_1_2_18 :\n  Index G H = Index G K * Index K H :=sorry\n\nend GroupTheory\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 36, end column 48: function expected at\n  Subgroup K\nterm has type\n  Type u_2",
+                    "Error on line 10, start column 2, end column 11: function expected at\n  Index\nterm has type\n  ?m.97",
+                    "Error on line 10, start column 14, end column 23: function expected at\n  Index\nterm has type\n  ?m.97",
+                    "Error on line 10, start column 26, end column 35: function expected at\n  Index\nterm has type\n  ?m.97"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "2": {
+        "nl": "Show that if $U$ is open in $X$ and $A$ is closed in $X$, then $U-A$ is open in $X$, and $A-U$ is closed in $X$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_17_4 {X : Type*} [TopologicalSpace X]\n  (U A : Set X) (hU : IsOpen U) (hA : IsClosed A) :\n  IsOpen (U \\ A) ∧ IsClosed (A \\ U) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Basic\n\ntheorem open_diff_of_open_closed {X : Type*} [TopologicalSpace X] {U A : Set X}\n    (hU : IsOpen U) (hA : IsClosed A) :\n    IsOpen (U \\ A) ∧ IsClosed (A \\ U) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Set TopologicalSpace\n\ntheorem exercise_17_4 {X : Type*} [TopologicalSpace X]\n  (U A : Set X) (hU : U isOpen) (hA : A isClosed) :\n  (U \\ A).isOpen ∧ (A \\ U).isClosed :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 2, end column 16: invalid field 'isOpen', the environment does not contain 'Set.isOpen'\n  U \\ A\nhas type\n  Set X",
+                    "Error on line 7, start column 2, end column 16: invalid field notation, type is not of the form (C ...) where C is a constant\n  U \\ A\nhas type\n  X → Prop",
+                    "Error on line 7, start column 19, end column 35: invalid field 'isClosed', the environment does not contain 'Set.isClosed'\n  A \\ U\nhas type\n  Set X",
+                    "Error on line 7, start column 19, end column 35: invalid field notation, type is not of the form (C ...) where C is a constant\n  A \\ U\nhas type\n  X → Prop",
+                    "Error on line 6, start column 40, end column 48: application type mismatch\n  A isClosed\nargument\n  isClosed\nhas type\n  ?m.45 : Sort ?u.44\nbut is expected to have type\n  X : Type u_1"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "3": {
+        "nl": "Let $Y$ be an ordered set in the order topology. Let $f, g: X \\rightarrow Y$ be continuous. Let $h: X \\rightarrow Y$ be the function $h(x)=\\min \\{f(x), g(x)\\}.$ Show that $h$ is continuous.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_18_8b {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y]\n  [LinearOrder Y] [OrderTopology Y] {f g : X → Y}\n  (hf : Continuous f) (hg : Continuous g) :\n  Continuous (λ x => min (f x) (g x)) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Order\n\nvariable {X Y : Type*} [TopologicalSpace X] [Preorder Y] [TopologicalSpace Y] [OrderTopology Y]\n\ntheorem continuous_min_of_continuous {f g : X → Y} (hf : Continuous f) (hg : Continuous g) :\n  Continuous (λ x, min (f x) (g x)) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 79, end column 94: invalid binder annotation, type is not a class instance\n  ?m.36\nuse the command `set_option checkBinderAnnotations false` to disable the check",
+                    "Error on line 6, start column 17, end column 18: unexpected token ','; expected '↦', '=>'"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Filter Topology OrderTopology\n\ntheorem exercise_23_1 {X Y : Type*} [OrderTopology Y] (f g : X → Y)\n  (hf : Continuous f) (hg : Continuous g) :\n  Continuous (λ x, min (f x) (g x)) :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 17, end column 18: unexpected token ','; expected '↦', '=>'"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "4": {
+        "nl": "Prove that the intersection of any collection of subspaces of $V$ is a subspace of $V$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Complex Polynomial LinearMap FiniteDimensional Module Module.End\nopen scoped BigOperators\n\ntheorem exercise_1_8 {F V : Type*} [AddCommGroup V] [Field F]\n  [Module F V] {ι : Type*} (u : ι → Submodule F V) :\n  ∃ U : Submodule F V, (⋂ (i : ι), (u i).carrier) = ↑U :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.LinearAlgebra.Submodule.Basic\n\nvariable {K : Type*} [Field K]\nvariable {V : Type*} [AddCommGroup V] [Module K V]\nvariable (𝒮 : Set (Submodule K V))\n\ntheorem intersection_of_subspaces_is_subspace :\n  Submodule K V :=\n  ⋂₀ 𝒮\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 4, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 5, start column 14, end column 33: unknown constant 'Unit'",
+                    "Error on line 9, start column 2, end column None: expected token",
+                    "Error on line 8, start column 2, end column 15: unknown constant 'Unit'"
+                ]
+            },
+            "OA2": 3
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Set VectorSpace\n\ntheorem exercise_1_5 {V : Type*} [VectorSpace V ℝ]\n  (S : Set (Subspace V)) :\n  Subspace V (⋂₀ S) :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 34, end column 49: invalid binder annotation, type is not a class instance\n  ?m.12\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "5": {
+        "nl": "Prove that $\\frac{(x+2)^p-2^p}{x}$, where $p$ is an odd prime, is irreducible in $\\mathbb{Z}[x]$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_9_4_2d {p : ℕ} (hp : p.Prime ∧ p > 2)\n  {f : Polynomial ℤ} (hf : f = (X + 2)^p):\n  Irreducible (∑ n in (f.support \\ {0}), (f.coeff n : Polynomial ℤ) * X ^ (n-1) :\n  Polynomial ℤ) :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Polynomial.Basic\nimport Mathlib.Data.Polynomial.Eval\nimport Mathlib.RingTheory.Polynomial.Basic\nimport Mathlib.RingTheory.Polynomial.Cyclotomic\nimport Mathlib.RingTheory.Polynomial.GaussLemma\n\nopen Polynomial\n\ntheorem irreducible_of_odd_prime (p : ℕ) (hp : Nat.Prime p ∧ Odd p) :\n  Irreducible ((Polynomial.X + 2)^p - C (2^p) : Polynomial ℤ) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 5, end column 15: unknown namespace 'Polynomial'",
+                    "Error on line 9, start column 59, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\ntheorem exercise_11_4_1c {p : ℕ} (hp : Odd p) :\n  Irreducible ((x + 2) ^ p - 2 ^ p) :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "6": {
+        "nl": "Prove that if an integer is the sum of two rational squares, then it is the sum of two integer squares.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_8_3_4 {R : Type*} {n : ℤ} {r s : ℚ}\n  (h : r^2 + s^2 = n) :\n  ∃ a b : ℤ, a^2 + b^2 = n :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Rat.Basic\nimport Mathlib.Data.Int.Basic\n\ntheorem int_sum_of_rat_squares_is_sum_of_int_squares\n  (n : ℤ) (a b : ℚ) (h : n = a^2 + b^2) :\n  ∃ x y : ℤ, n = x^2 + y^2 :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 27, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Int Rat\n\ntheorem exercise_1_1_28 (n : ℤ) (h : ∃ (a b : ℚ), n = a^2 + b^2) :\n  ∃ (a b : ℤ), n = a^2 + b^2 :=sorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "=",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "7": {
+        "nl": "Prove that $x^6+30x^5-15x^3 + 6x-120$ is irreducible in $\\mathbb{Z}[x]$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_9_4_2b : Irreducible\n  (X^6 + 30*X^5 - 15*X^3 + 6*X - 120 : Polynomial ℤ) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Polynomial.Basic\nimport Mathlib.Data.Polynomial.Eval\nimport Mathlib.RingTheory.Polynomial.Basic\n\nopen Polynomial\n\ntheorem irreducible_poly :\n  Irreducible (X^6 + 30*X^5 - 15*X^3 + 6*X - 120 : Polynomial ℤ) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 15: unknown namespace 'Polynomial'",
+                    "Error on line 8, start column 16, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\ntheorem exercise_11_4_1c {R : Type*} [IntegralDomain R] [IsDomain R]\n  (hR : R = ℤ) :\n  Irreducible (120 - 15 * X^3 + 30 * X^5 + X^6 : Polynomial R) :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 38, end column 54: invalid binder annotation, type is not a class instance\n  ?m.12\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "8": {
+        "nl": "Let $A$ be an abelian group and let $B$ be a subgroup of $A$. Prove that $A / B$ is abelian.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_3_1_3a {A : Type*} [CommGroup A] (B : Subgroup A) :\n  ∀ a b : A ⧸ B, a*b = b*a :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.QuotientGroup\n\nvariable {A : Type*} [AddCommGroup A] (B : AddSubgroup A)\n\ntheorem quotient_is_abelian : AddCommGroup (A ⧸ B) :=\nby infer_instance\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 5, start column 46, end column None: expected token"
+                ]
+            },
+            "OA2": 3
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen AddMonoid QuotientAddMonoid\n\ntheorem exercise_1_1_28 {A : Type*} [AddCommGroup A] {B : Set A} (hB : IsSubgroup B) :\n  AddCommGroup (QuotientAddMonoid B) :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 15, end column 32: unknown namespace 'QuotientAddMonoid'",
+                    "Error on line 5, start column 71, end column 83: function expected at\n  IsSubgroup\nterm has type\n  ?m.12",
+                    "Error on line 6, start column 16, end column 35: function expected at\n  QuotientAddMonoid\nterm has type\n  ?m.29"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "9": {
+        "nl": "Prove that a group of order $p^2$, $p$ a prime, has a normal subgroup of order $p$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ntheorem exercise_2_5_44 {G : Type*} [Group G] [Fintype G] {p : ℕ}\n  (hp : Nat.Prime p) (hG : card G = p^2) :\n  ∃ (N : Subgroup G) (Fin : Fintype N), @card N Fin = p ∧ N.Normal :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.OrderOfElement\nimport Mathlib.GroupTheory.Sylow\n\ntheorem group_of_order_p2_has_normal_subgroup_p {G : Type*} [Group G] {p : ℕ} [hp : Fact (Nat.Prime p)]\n  (hG : Fintype.card G = p ^ 2) :\n  ∃ (H : Subgroup G), Fintype.card H = p ∧ H.Normal :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 8, end column 22: failed to synthesize\n  Fintype G\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 6, start column 22, end column 36: failed to synthesize\n  Fintype ↥H\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command."
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup\n\ntheorem exercise_3_3_18 {p : ℕ} (hp : Prime p) :\n  ∀ {G : Type*} [Group G] [Fintype G] [Card G = p^2], ∃ H : Subgroup G, H.Normal ∧ Card H = p :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 39, end column 51: invalid binder annotation, type is not a class instance\n  ?m.118 = p ^ 2\nuse the command `set_option checkBinderAnnotations false` to disable the check",
+                    "Error on line 6, start column 39, end column 45: function expected at\n  Card\nterm has type\n  ?m.61"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "10": {
+        "nl": "Let $p$ be an odd prime and let $1 + \\frac{1}{2} + ... + \\frac{1}{p - 1} = \\frac{a}{b}$, where $a, b$ are integers. Show that $p \\mid a$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ntheorem exercise_4_2_9 {p : ℕ} (hp : Nat.Prime p) (hp1 : Odd p) :\n  ∃ (a b : ℤ), (a / b : ℚ) = ∑ i in Finset.range p, 1 / (i + 1) → ↑p ∣ a :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Nat.Prime\nimport Mathlib.Data.Rat.Basic\nimport Mathlib.Data.Int.Basic\n\ntheorem odd_prime_harmonic_sum_num_divisible\n  (p : ℕ) (hp : Nat.Prime p) (hp_odd : p ≠ 2) :\n  let S := (Finset.range (p)).filter (fun n => n ≠ 0)\n  let sum := (S.sum (fun k => (1 : ℚ) / k))\n  ∃ (a b : ℤ), sum = a / b ∧ Int.gcd a b = 1 ∧ ↑p ∣ a :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 41, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Nat\n\ntheorem exercise_1_5 (p : Nat) (hp : Odd p) (eq : (1 + ∑ i in Finset.range (p - 1), 1 / (i + 1)) = a / b) :\n  p ∣ a :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "=",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "11": {
+        "nl": "If $k \\geq 2$ and $\\mathbf{x} \\in R^{k}$, prove that there exists $\\mathbf{y} \\in R^{k}$ such that $\\mathbf{y} \\neq 0$ but $\\mathbf{x} \\cdot \\mathbf{y}=0$",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_1_18a\n  (n : ℕ)\n  (h : n > 1)\n  (x : EuclideanSpace ℝ (Fin n)) -- R^n\n  : ∃ (y : EuclideanSpace ℝ (Fin n)), y ≠ 0 ∧ (inner x y) = (0 : ℝ) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Real.Basic\nimport Mathlib.Data.Fin.VecNotation\nimport Mathlib.LinearAlgebra.FinInnerProduct\n\ntheorem exists_nonzero_orthogonal_vector {k : ℕ} (hk : k ≥ 2) (x : Fin k → ℝ) :\n  ∃ (y : Fin k → ℝ), y ≠ 0 ∧ (∑ i, x i * y i) = 0 :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 57, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Vector Space\n\ntheorem exercise_1_5 (k : ℕ) (x : ℜ ^ k) (hk : k ≥ 2) :\n  ∃ y : ℜ ^ k, y ≠ 0 ∧ x • y = 0 :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 12, end column 17: unknown namespace 'Space'",
+                    "Error on line 5, start column 34, end column 39: failed to synthesize\n  HPow (Sort ?u.12) ℕ ?m.18\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 6, start column 8, end column 13: failed to synthesize\n  HPow (Sort ?u.12) ℕ ?m.863\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command."
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "12": {
+        "nl": "Show that $ \\int_{-\\infty}^{\\infty} \\frac{\\cos x}{x^2 + a^2} dx = \\pi \\frac{e^{-a}}{a}$ for $a > 0$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Complex Filter Function Metric Finset\nopen scoped BigOperators Topology\n\ntheorem exercise_3_3 (a : ℝ) (ha : 0 < a) :\n    Tendsto (λ y => ∫ x in -y..y, Real.cos x / (x ^ 2 + a ^ 2))\n    atTop (𝓝 (Real.pi * (Real.exp (-a) / a))) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.SpecialFunctions.Integrals\nimport Mathlib.Analysis.Fourier.Transform\n\ntheorem integral_cos_over_xsq_add_asq (a : ℝ) (ha : 0 < a) :\n  ∫ x : ℝ, (Real.cos x) / (x^2 + a^2) = Real.pi * Real.exp (-a) / a :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 54, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Real Function Topology\n\ntheorem exercise_43_1 (a : ℝ) (ha : a > 0) :\n  (∫ x in (-∞:ℝ)^∞, cos x / (x^2 + a^2) ∂x) = π * (exp (-a) / a) :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 12, end column None: expected token"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "13": {
+        "nl": "Let $G$ be any group. Prove that the map from $G$ to itself defined by $g \\mapsto g^{-1}$ is a homomorphism if and only if $G$ is abelian.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_1_6_17 {G : Type*} [Group G] (f : G → G)\n  (hf : f = λ g => g⁻¹) :\n  ∀ x y : G, f x * f y = f (x*y) ↔ ∀ x y : G, x*y = y*x :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Algebra.Group.Basic\n\nvariable (G : Type*) [Group G]\n\ntheorem inv_map_is_hom_iff_abelian :\n  (∀ g h : G, (g * h)⁻¹ = g⁻¹ * h⁻¹) ↔ (∀ g h : G, g * h = h * g) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_1_1_26 {G : Type*} [Group G]\n  (inv_hom : ∀ g₁ g₂ : G, (g₁ * g₂)⁻¹ = g₁⁻¹ * g₂⁻¹) :\n  Group.IsAbelian G :=sorry\n\ntheorem exercise_1_1_26b {G : Type*} [Group G]\n  (h : Group.IsAbelian G) :\n  ∀ g₁ g₂ : G, (g₁ * g₂)⁻¹ = g₁⁻¹ * g₂⁻¹ :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 2, end column 19: unknown constant 'Group.IsAbelian'",
+                    "Error on line 11, start column 7, end column 24: unknown constant 'Group.IsAbelian'"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "14": {
+        "nl": "Suppose $f^{\\prime}(x)>0$ in $(a, b)$. Prove that $f$ is strictly increasing in $(a, b)$, and let $g$ be its inverse function. Prove that $g$ is differentiable, and that $g^{\\prime}(f(x))=\\frac{1}{f^{\\prime}(x)} \\quad(a<x<b)$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_5_2 {a b : ℝ}\n  {f g : ℝ → ℝ} (hf : ∀ x ∈ Set.Ioo a b, deriv f x > 0)\n  (hg : g = f⁻¹)\n  (hg_diff : DifferentiableOn ℝ g (Set.Ioo a b)) :\n  DifferentiableOn ℝ g (Set.Ioo a b) ∧\n  ∀ x ∈ Set.Ioo a b, deriv g x = 1 / deriv f x :=sorry",
+            "OA": 3,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 3
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.Calculus.Deriv.Basic\nimport Mathlib.Analysis.Calculus.Inverse\n\nvariable {a b : ℝ} {f : ℝ → ℝ}\n\ntheorem strict_mono_of_deriv_pos (h : ∀ x ∈ Set.Ioo a b, 0 < deriv f x) :\n  StrictMonoOn f (Set.Ioo a b) :=\nsorry\n\ntheorem inverse_deriv\n  (h₁ : ∀ x ∈ Set.Ioo a b, 0 < deriv f x)\n  (h₂ : ContinuousOn f (Set.Ioo a b))\n  (h₃ : ∀ x ∈ Set.Ioo a b, DifferentiableAt ℝ f x)\n  (h₄ : Function.InjectiveOn f (Set.Ioo a b)) :\n  ∀ x ∈ Set.Ioo a b,\n    DifferentiableAt ℝ (Function.invFunOn f (Set.Ioo a b)) (f x) ∧\n    deriv (Function.invFunOn f (Set.Ioo a b)) (f x) = 1 / deriv f x :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 42, end column None: expected token",
+                    "Error on line 11, start column 12, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal\nopen scoped Topology\n\ntheorem exercise_5_8\n  {f g : ℝ → ℝ}\n  (hf1 : ∀ x ∈ Ioi a, Ioo a b ⊆ Ioo x b → DifferentiableAt ℝ f x)\n  (hf2 : ∀ x ∈ Ioi a, Ioo a b ⊆ Ioo x b → 0 < fderiv f x)\n  (hg : g = inverseFunction f) :\n  -- Part 1: f is strictly increasing in (a, b)\n  ∀ x y ∈ Ioo a b, x < y → f x < f y ∧\n  -- Part 2: g is differentiable\n  DifferentiableAt ℝ g (f x) ∧\n  -- Part 3: g'(f(x)) = 1 / f'(x)\n  gderiv g (f x) = (1 : ℝ) / fderiv f x :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 12, start column 7, end column 9: unexpected token '∈'; expected ','"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "15": {
+        "nl": "Suppose (a) $f$ is continuous for $x \\geq 0$, (b) $f^{\\prime}(x)$ exists for $x>0$, (c) $f(0)=0$, (d) $f^{\\prime}$ is monotonically increasing. Put $g(x)=\\frac{f(x)}{x} \\quad(x>0)$ and prove that $g$ is monotonically increasing.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_5_6\n  {f : ℝ → ℝ}\n  (hf1 : Continuous f)\n  (hf2 : ∀ x, DifferentiableAt ℝ f x)\n  (hf3 : f 0 = 0)\n  (hf4 : Monotone (deriv f)) :\n  MonotoneOn (λ x => f x / x) (Set.Ioi 0) :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.Calculus.Deriv.Basic\nimport Mathlib.Analysis.Calculus.MeanValue\nimport Mathlib.Analysis.SpecialFunctions.Pow\n\nopen Set\n\nvariable {f : ℝ → ℝ}\n\ntheorem monotone_of_deriv_monotone\n  (h_cont : ContinuousOn f (Ici 0))\n  (h_deriv : ∀ x > 0, HasDerivAt f (deriv f x) x)\n  (h_f0 : f 0 = 0)\n  (h_deriv_mono : MonotoneOn (deriv f) (Ioi 0)) :\n  MonotoneOn (λ x => f x / x) (Ioi 0) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 8: unknown namespace 'Set'",
+                    "Error on line 11, start column 17, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Topology Filter Real\n\nvariable {f : ℝ → ℝ}\n\ntheorem exercise_5_6\n  (hf1 : ContinuousOn f (Ici 0))\n  (hf2 : DifferentiableOn (Ioi 0) f)\n  (hf3 : f 0 = 0)\n  (hf4 : Monotone (fun x => f x)) :\n  Monotone (fun x => f x / x : Ioi 0 → ℝ) :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 9, start column 9, end column 35: type expected, got\n  (DifferentiableOn ?m.1370 f : Set ℝ → Prop)"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "16": {
+        "nl": "Suppose $f$ is continuous in a region $\\Omega$. Prove that any two primitives of $f$ (if they exist) differ by a constant.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Complex Filter Function Metric Finset\nopen scoped BigOperators Topology\n\ntheorem exercise_1_26\n  (f F₁ F₂ : ℂ → ℂ) (Ω : Set ℂ) (h1 : IsOpen Ω) (h2 : IsConnected Ω)\n  (hF₁ : DifferentiableOn ℂ F₁ Ω) (hF₂ : DifferentiableOn ℂ F₂ Ω)\n  (hdF₁ : ∀ x ∈ Ω, deriv F₁ x = f x) (hdF₂ : ∀ x ∈ Ω, deriv F₂ x = f x)\n  : ∃ c : ℂ, ∀ x, F₁ x = F₂ x + c :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.Calculus.FDeriv.Basic\nimport Mathlib.Topology.Connected\n\nvariable {𝕜 : Type*} [NontriviallyNormedField 𝕜] [NormedAddCommGroup 𝕜]\nvariable {E : Type*} [NormedAddCommGroup E] [NormedSpace 𝕜 E]\nvariable {Ω : Set E} {f : E → E}\n\ntheorem primitives_diff_const\n  (hf : ContinuousOn f Ω)\n  (F G : E → E)\n  (hF : ∀ x ∈ Ω, HasDerivWithinAt F (f x) Ω x)\n  (hG : ∀ x ∈ Ω, HasDerivWithinAt G (f x) Ω x)\n  (hΩ : IsConnected Ω) :\n  ∃ c : E, ∀ x ∈ Ω, F x = G x + c :=\nsorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 5, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 6, start column 14, end column 19: unknown constant 'Unit'",
+                    "Error on line 11, start column 12, end column None: expected token"
+                ]
+            },
+            "OA2": 3
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal\nopen scoped Topology\n\ntheorem exercise_1_1_28 {Ω : Type*} [TopologicalSpace Ω] {f : Ω → ℝ}\n  (hf : Continuous f) :\n  ∀ F₁ F₂, (∀ x ∈ Ω, F₁ x = ∫ y in Icc 0 x, f y ∂y) →\n  (∀ x ∈ Ω, F₂ x = ∫ y in Icc 0 x, f y ∂y) →\n  ∃ c, ∀ x ∈ Ω, F₁ x = F₂ x + c :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 12, end column 50: failed to synthesize\n  Membership ?m.1850 (Type u_1)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 9, start column 3, end column 41: failed to synthesize\n  Membership ?m.2171 (Type u_1)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 10, start column 7, end column 31: failed to synthesize\n  Membership ?m.2342 (Type u_1)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 8, start column 21, end column 25: function expected at\n  F₁\nterm has type\n  ?m.1842",
+                    "Error on line 8, start column 35, end column 42: function expected at\n  Icc\nterm has type\n  ?m.1328",
+                    "Error on line 9, start column 12, end column 16: function expected at\n  F₂\nterm has type\n  ?m.2493 F₁",
+                    "Error on line 9, start column 26, end column 33: function expected at\n  Icc\nterm has type\n  ?m.1328",
+                    "Error on line 10, start column 16, end column 20: function expected at\n  F₁\nterm has type\n  ?m.1842",
+                    "Error on line 10, start column 23, end column 27: function expected at\n  F₂\nterm has type\n  ?m.2493 F₁",
+                    "Error on line 9, start column 37, end column 38: application type mismatch\n  f y\nargument\n  y\nhas type\n  ?m.1976 : Type ?u.1970\nbut is expected to have type\n  Ω : Type u_1"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "17": {
+        "nl": "Show that if $X$ is normal, every pair of disjoint closed sets have neighborhoods whose closures are disjoint.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_31_2 {X : Type*}\n  [TopologicalSpace X] [NormalSpace X] {A B : Set X}\n  (hA : IsClosed A) (hB : IsClosed B) (hAB : Disjoint A B) :\n  ∃ (U V : Set X), IsOpen U ∧ IsOpen V ∧ A ⊆ U ∧ B ⊆ V ∧ closure U ∩ closure V = ∅ :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Separation\n\ntheorem normal_disjoint_closed_have_disjoint_closure_neighborhoods\n  {X : Type*} [TopologicalSpace X] [NormalSpace X]\n  (A B : Set X) (hA : IsClosed A) (hB : IsClosed B) (h_disj : Disjoint A B) :\n  ∃ U V : Set X, IsOpen U ∧ IsOpen V ∧ A ⊆ U ∧ B ⊆ V ∧ Disjoint (closure U) (closure V) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 11, end column 12: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_32_2 {X : Type*} [TopologicalSpace X] [NormalSpace X]\n  (A B : Set X) (hAB : Disjoint A B) (hA : IsClosed A) (hB : IsClosed B) :\n  ∃ U V : Set X, IsClosed U ∧ IsClosed V ∧ U ⊆ A ∧ V ⊆ B ∧ Disjoint (closure U) (closure V) :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "18": {
+        "nl": "If $\\Sigma a_{n}$ converges, and if $\\left\\{b_{n}\\right\\}$ is monotonic and bounded, prove that $\\Sigma a_{n} b_{n}$ converges.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_3_8\n  (a b : ℕ → ℝ)\n  (h1 : ∃ y, (Tendsto (λ n => (∑ i in (range n), a i)) atTop (𝓝 y)))\n  (h2 : Monotone b)\n  (h3 : Bornology.IsBounded (Set.range b)) :\n  ∃ y, Tendsto (λ n => (∑ i in (range n), (a i) * (b i))) atTop (𝓝 y) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Real.Basic\nimport Mathlib.Data.Real.Sequence\nimport Mathlib.Topology.Algebra.Order.MonotoneContinuity\n\nopen Filter\n\ntheorem summable_series_mul_monotone_bounded\n  {a b : ℕ → ℝ}\n  (ha : Summable a)\n  (hb_mono : Monotone b ∨ Antitone b)\n  (hb_bdd : BddAbove (Set.range b) ∧ BddBelow (Set.range b)) :\n  Summable (λ n => a n * b n) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 11: unknown namespace 'Filter'",
+                    "Error on line 10, start column 24, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped BigOperators\n\ntheorem exercise_3_28 {α : Type*} [LinearOrderedCommSemiring α] [Archimedean α]\n  (a : ℕ → α) (h : ConvergentSeries a)\n  (b : ℕ → α) (hb : Monotone b ∧ Bounded b) :\n  ConvergentSeries (a *ₜ b) :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 35, end column 62: invalid binder annotation, type is not a class instance\n  LinearOrderedCommSemiring α\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "19": {
+        "nl": "If $f$ is defined on $E$, the graph of $f$ is the set of points $(x, f(x))$, for $x \\in E$. In particular, if $E$ is a set of real numbers, and $f$ is real-valued, the graph of $f$ is a subset of the plane. Suppose $E$ is compact, and prove that $f$ is continuous on $E$ if and only if its graph is compact.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_4_6\n  (f : ℝ → ℝ)\n  (E : Set ℝ)\n  (G : Set (ℝ × ℝ))\n  (h₁ : IsCompact E)\n  (h₂ : G = {(x, f x) | x ∈ E})\n  : ContinuousOn f E ↔ IsCompact G :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Basic\nimport Mathlib.Topology.ContinuousFunction.Basic\nimport Mathlib.Topology.SubsetProperties\n\nopen Set\n\nvariable {E : Type*} [TopologicalSpace E]\nvariable {F : Type*} [TopologicalSpace F]\n\ndef graph (f : E → F) (E' : Set E) : Set (E × F) := {p | ∃ x ∈ E', p = (x, f x)}\n\ntheorem continuous_iff_graph_compact\n  {E : Type*} [TopologicalSpace E] [CompactSpace E]\n  {f : E → ℝ} :\n  ContinuousOn f univ ↔ IsCompact (graph f univ) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 8: unknown namespace 'Set'",
+                    "Error on line 7, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 8, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 10, start column 44, end column None: expected token",
+                    "Error on line 13, start column 11, end column 12: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Set TopologicalSpace\n\ntheorem exercise_1_3_18 {E : Set ℝ} {f : E → ℝ}\n  (hE : CompactSpace E) :\n  Continuous f ↔ CompactSpace (Set.prod E (f '' E)) :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 48, end column 49: application type mismatch\n  f '' E\nargument\n  E\nhas type\n  Set ℝ : Type\nbut is expected to have type\n  Set ↑E : Type"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "20": {
+        "nl": "Show that 1729 is the smallest positive integer expressible as the sum of two different integral cubes in two ways.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Real\nopen scoped BigOperators\n\ntheorem exercise_18_4 {n : ℕ} (hn : ∃ x y z w : ℤ,\n  x^3 + y^3 = n ∧ z^3 + w^3 = n ∧ x ≠ z ∧ x ≠ w ∧ y ≠ z ∧ y ≠ w) :\n  n ≥ 1729 :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "theorem ramanujan_number :\n  ∀ n : ℕ, (∃ (a b c d : ℕ), a ≠ b ∧ c ≠ d ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧\n    n = a^3 + b^3 ∧ n = c^3 + d^3) →\n    1729 ≤ n :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Nat\n\n-- Define a function to check if a number can be expressed as the sum of two different integral cubes\ndef isSumOfTwoCubes (n : Nat) : Bool :=\n  let cubes := [0..n].filter (fun i => i ≠ 0) -- Generate cubes of numbers from 0 to n\n  let cubeSet := cubes.map (fun i => i ^ 3)\n  let pairs := (cubes × cubes).filter (fun p => p.1 ≠ p.2 && p.1 ^ 3 + p.2 ^ 3 = n)\n  pairs.size > 0\n\n-- Define a function to find the smallest number expressible as the sum of two different integral cubes in two ways\ndef findSmallestNumber : Nat :=\n  let mut n := 1\n  while true do\n    let count := (let cubes := [0..n].filter (fun i => i ≠ 0); \n                  let cubeSet := cubes.map (fun i => i ^ 3);\n                  let pairs := (cubes × cubes).filter (fun p => p.1 ≠ p.2 && p.1 ^ 3 + p.2 ^ 3 = n);\n                  pairs.size)\n    if count = 2 then\n      return n\n    else\n      n := n + 1\n\n-- Check if 1729 is the smallest number expressible as the sum of two different integral cubes in two ways\ntheorem exercise_33_1 : isSumOfTwoCubes 1729 ∧ findSmallestNumber = 1729 := sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 9, start column 16, end column 21: application type mismatch\n  Prod cubes\nargument\n  cubes\nhas type\n  List ?m.495 : Type ?u.262\nbut is expected to have type\n  Type ?u.500 : Type (?u.500 + 1)",
+                    "Error on line 7, start column 16, end column 20: invalid field 'n', the environment does not contain 'Float.n'\n  0.\nhas type\n  Float",
+                    "Error on line 10, start column 2, end column 12: invalid field notation, type is not of the form (C ...) where C is a constant\n  pairs\nhas type\n  ?m.3534",
+                    "Error on line 14, start column 5, end column 9: unexpected token 'mut'; expected '_', 'rec', identifier or term"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "21": {
+        "nl": "Prove that if $|G|=132$ then $G$ is not simple.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_4_5_22 {G : Type*} [Fintype G] [Group G]\n  (hG : card G = 132) : ¬ IsSimpleGroup G :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.Sylow\n\ntheorem group_order_132_not_simple {G : Type*} [Group G] (hG : Fintype.card G = 132) : ¬ SimpleGroup G :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 63, end column 77: failed to synthesize\n  Fintype G\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 3, start column 89, end column 102: function expected at\n  SimpleGroup\nterm has type\n  ?m.56"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_3_1_18 {G : Type*} [Group G] [Fintype G] (hG : card G = 132) :\n  ¬ SimpleGroup G :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 4, end column 17: function expected at\n  SimpleGroup\nterm has type\n  ?m.56"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "<",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "22": {
+        "nl": "If $G$ is an abelian group and if $G$ has an element of order $m$ and one of order $n$, where $m$ and $n$ are relatively prime, prove that $G$ has an element of order $mn$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ntheorem exercise_2_6_15 {G : Type*} [CommGroup G] {m n : ℕ}\n  (hm : ∃ (g : G), orderOf g = m)\n  (hn : ∃ (g : G), orderOf g = n)\n  (hmn : m.Coprime n) :\n  ∃ (g : G), orderOf g = m * n :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.OrderOfElement\nimport Mathlib.GroupTheory.Perm.Cycle.Type\n\ntheorem abelian_group_element_order_coprime {G : Type*} [Group G] [CommGroup G]\n  {m n : ℕ} (hm : ∃ x : G, x.order = m) (hn : ∃ y : G, y.order = n) (h_coprime : Nat.Coprime m n) :\n  ∃ z : G, z.order = m * n :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 27, end column 34: invalid field notation, type is not of the form (C ...) where C is a constant\n  x\nhas type\n  G",
+                    "Error on line 5, start column 55, end column 62: invalid field notation, type is not of the form (C ...) where C is a constant\n  y\nhas type\n  G",
+                    "Error on line 6, start column 11, end column 18: invalid field notation, type is not of the form (C ...) where C is a constant\n  z\nhas type\n  G"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function\n\ntheorem exercise_1_1_28 {G : Type*} [Group G] [Abelian G]\n  (hm : ∃ g : G, Order g = Some m)\n  (hn : ∃ h : G, Order h = Some n)\n  (hn_prime : RelativelyPrime m n) :\n  ∃ k : G, Order k = Some (m * n) :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 47, end column 56: invalid binder annotation, type is not a class instance\n  ?m.18\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "23": {
+        "nl": "If $G$ is a nonabelian group of order 6, prove that $G \\simeq S_3$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ndef exercise_2_5_37 (G : Type*) [Group G] [Fintype G]\n  (hG : card G = 6) (hG' : IsEmpty (CommGroup G)) :\n  G ≃* Equiv.Perm (Fin 3) :=sorry",
+            "OA": 3,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 3
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.SpecificGroups.Symmetric\nimport Mathlib.GroupTheory.GroupAction.Basic\n\ntheorem nonabelian_group_order_six_iso_S3 {G : Type*} [Group G] [Fintype G] (hG : Fintype.card G = 6) (hG' : ¬ CommGroup G) :\n  Nonempty (G ≃* Sym 3) :=\nsorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 51, end column 52: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 3
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_1_1_26 {G : Type*} [Group G]\n  (hG : NonAbelian G) (hG_order : # G = 6) :\n  G ≃ G₃ :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 33, end column 35: unexpected token '#'; expected term"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "24": {
+        "nl": "Show that every locally compact Hausdorff space is regular.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_32_3 {X : Type*} [TopologicalSpace X]\n  (hX : LocallyCompactSpace X) (hX' : T2Space X) :\n  RegularSpace X :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Separation\n\ntheorem locallyCompactSpace_is_regular {X : Type*} [TopologicalSpace X] [LocallyCompactSpace X] [T2Space X] :\n  RegularSpace X :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 48, end column 49: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_32_3 {X : Type*} [TopologicalSpace X]\n  (hX : LocallyCompactSpace X) (hH : HausdorffSpace X) :\n  RegularSpace X :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 37, end column 53: function expected at\n  HausdorffSpace\nterm has type\n  ?m.22"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "25": {
+        "nl": "Prove that $\\sum 1/k(\\log(k))^p$ diverges when $p \\leq 1$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Real Function\nopen scoped Topology\n\ntheorem exercise_3_63b (p : ℝ) (f : ℕ → ℝ) (hp : p ≤ 1)\n  (h : f = λ (k : ℕ) => (1 : ℝ) / (k * (log k) ^ p)) :\n  ¬ ∃ l, Tendsto f atTop (𝓝 l) :=sorry",
+            "OA": 2,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 2
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.SpecialFunctions.Log.Basic\nimport Mathlib.Data.Real.Basic\nimport Mathlib.Data.Nat.Basic\nimport Mathlib.Analysis.SpecificLimits.Basic\nimport Mathlib.Topology.Instances.Real\nimport Mathlib.Analysis.SpecificLimits.Normed\n\nopen Real\n\ntheorem sum_one_div_k_logk_p_diverges {p : ℝ} (hp : p ≤ 1) :\n  ¬ Summable (λ k : ℕ, if k ≥ 2 then 1 / (k * (log k) ^ p) else 0) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 5, end column 9: unknown namespace 'Real'",
+                    "Error on line 10, start column 54, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Real Function\n\ntheorem exercise_3_63b (p : ℝ) (hp : p ≤ 1) :\n  ¬ Tendsto (λ k : ℕ, 1 / (k * (log k) ^ p)) atTop (𝓝 (0 : ℝ)) :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 20, end column 21: unexpected token ','; expected '↦', '=>'"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "=",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "26": {
+        "nl": "Prove that if $G$ is an abelian simple group then $G \\cong Z_{p}$ for some prime $p$ (do not assume $G$ is a finite group).",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_3_4_1 (G : Type*) [CommGroup G] [IsSimpleGroup G] :\n    IsCyclic G ∧ ∃ G_fin : Fintype G, Nat.Prime (@card G G_fin) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.SimpleGroup\nimport Mathlib.GroupTheory.Abelianization\nimport Mathlib.Data.ZMod.Basic\n\ntheorem abelian_simple_group_is_cyclic_prime {G : Type*} [Group G] [IsSimpleGroup G] [CommGroup G] :\n  ∃ (p : ℕ) (hp : Nat.Prime p), Nonempty (G ≃+ Additive (ZMod p)) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 54, end column 55: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup\n\ntheorem exercise_1_1_28 {G : Type*} [Group G] [IsAbelian G]\n  (hG : SimpleGroup G) : ∃ (p : ℕ), Prime p ∧ G ≃ AddMonoid (Zmod p) :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 47, end column 58: invalid binder annotation, type is not a class instance\n  ?m.18\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "27": {
+        "nl": "Prove that in the ring $\\mathbb{Z}[x],(2) \\cap(x)=(2 x)$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\ntheorem exercise_10_2_4 :\n  span ({2} : Set $ Polynomial ℤ) ⊓ (span {X}) =\n  span ({2 * X} : Set $ Polynomial ℤ) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Polynomial.RingDivision\nimport Mathlib.RingTheory.Ideal.Operations\n\nopen Polynomial Ideal\n\ntheorem Zx_two_cap_x_eq_two_x :\n  (Ideal.span ({2} : Set (ℤ[X]))) ⊓ (Ideal.span ({X} : Set (ℤ[X]))) = Ideal.span ({2 * X} : Set (ℤ[X])) :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 5, end column 15: unknown namespace 'Polynomial'",
+                    "Error on line 7, start column 27, end column 28: unexpected token '['; expected ')', ',' or ':'"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\ntheorem exercise_11_4_1a : (2 : ℤ[X]).Intersect (X : ℤ[X]) = (2 * X : Ideal ℤ[X]) :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 27, end column 58: invalid field 'Intersect', the environment does not contain 'Polynomial.Intersect'\n  2\nhas type\n  ℤ[X]",
+                    "Error on line 6, start column 62, end column 67: failed to synthesize\n  HMul ℕ ?m.91[X] (Ideal ℤ[X])\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command."
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "28": {
+        "nl": "Prove that if $|G|=1365$ then $G$ is not simple.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_4_5_20 {G : Type*} [Fintype G] [Group G]\n  (hG : card G = 1365) : ¬ IsSimpleGroup G :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.Sylow\n\ntheorem group_order_1365_not_simple {G : Type*} [Group G] (hG : Fintype.card G = 1365) : ¬ SimpleGroup G :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 64, end column 78: failed to synthesize\n  Fintype G\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 3, start column 91, end column 104: function expected at\n  SimpleGroup\nterm has type\n  ?m.56"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_1_1_28 {G : Type*} [Group G] [Fintype G] (hG : card G = 1365) :\n  ∃ H : Subgroup G, H ≠ ⊥ ∧ H ≠ G ∧ IsNormal H :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 32, end column 33: application type mismatch\n  H ≠ G\nargument\n  G\nhas type\n  Type u_1 : Type (u_1 + 1)\nbut is expected to have type\n  Subgroup G : Type u_1",
+                    "Error on line 7, start column 36, end column 46: function expected at\n  IsNormal\nterm has type\n  ?m.2036"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "<",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "29": {
+        "nl": "Show that X is countably compact if and only if every nested sequence $C_1 \\supset C_2 \\supset \\cdots$ of closed nonempty sets of X has a nonempty intersection.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ndef countably_compact (X : Type*) [TopologicalSpace X] :=\n  ∀ U : ℕ → Set X,\n  (∀ i, IsOpen (U i)) ∧ ((univ : Set X) ⊆ ⋃ i, U i) →\n  (∃ t : Finset ℕ, (univ : Set X) ⊆ ⋃ i ∈ t, U i)\n\ntheorem exercise_28_5\n  (X : Type*) [TopologicalSpace X] :\n  countably_compact X ↔ ∀ (C : ℕ → Set X), (∀ n, IsClosed (C n)) ∧\n  (∀ n, C n ≠ ∅) ∧ (∀ n, C n ⊆ C (n + 1)) → ∃ x, ∀ n, x ∈ C n :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Bases\nimport Mathlib.Topology.Separation\n\nvariable {X : Type*} [TopologicalSpace X]\n\ntheorem countably_compact_iff_nested_closed_inter_nonempty :\n  (∀ (U : Set (Set X)), U.Countable → (⋃₀ U = Set.univ) → ∃ F : Finset (Set X), (⋃₀ (F : Set (Set X))) = Set.univ ∧ F ⊆ U) ↔\n  (∀ (C : ℕ → Set X), (∀ n, IsClosed (C n)) → (∀ n, C n.Nonempty) → (∀ n, C (n + 1) ⊆ C n) → (⋂ n, C n).Nonempty) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 7, start column 39, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_28_1 {X : Type*} [TopologicalSpace X] :\n  CountablyCompact X ↔ ∀ (Cs : ℕ → Set X), (∀ n, IsClosed (Cs n)) → (∀ n, Cs n ≠ ∅) → Cs 0 ≠ ∅ ∧ (∀ n, Cs n ⊆ Cs (n+1)) → Cs 0 ∩ ⋂ i, Cs i ≠ ∅ :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 2, end column 20: function expected at\n  CountablyCompact\nterm has type\n  ?m.9"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "=",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "30": {
+        "nl": "If $C_{0}+\\frac{C_{1}}{2}+\\cdots+\\frac{C_{n-1}}{n}+\\frac{C_{n}}{n+1}=0,$ where $C_{0}, \\ldots, C_{n}$ are real constants, prove that the equation $C_{0}+C_{1} x+\\cdots+C_{n-1} x^{n-1}+C_{n} x^{n}=0$ has at least one real root between 0 and 1.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_5_4 {n : ℕ}\n  (C : ℕ → ℝ)\n  (hC : ∑ i in (range (n + 1)), (C i) / (i + 1) = 0) :\n  ∃ x, x ∈ (Set.Icc (0 : ℝ) 1) ∧ ∑ i in range (n + 1), (C i) * (x^i) = 0 :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Real.Basic\nimport Mathlib.Data.Polynomial.Basic\nimport Mathlib.Analysis.SpecialFunctions.Pow\n\nopen Polynomial\n\ntheorem exists_root_between_zero_one\n  {n : ℕ} {C : Fin (n + 1) → ℝ}\n  (h : (Finset.range (n + 1)).sum (λ k => C k / (k + 1)) = 0) :\n  ∃ x ∈ Set.Ioo (0 : ℝ) 1, (∑ k in Finset.range (n + 1), C k * x^k) = 0 :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 15: unknown namespace 'Polynomial'",
+                    "Error on line 8, start column 21, end column 23: unexpected token '+'; expected ')', ',' or ':'"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function\n\ntheorem exercise_6_3_1 (C : Fin (n + 1) → ℝ)\n  (h : C[0] + C[1]/2 + C[2]/3 + ··· + C[n-1]/n + C[n]/(n+1) = 0) :\n  ∃ x : ℝ, 0 < x ∧ x < 1 ∧ C[0] + C[1]*x + C[2]*x^2 + ··· + C[n-1]*x^(n-1) + C[n]*x^n = 0 :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 33, end column 34: unexpected token '·'; expected ')'"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "31": {
+        "nl": "Define $f_{n}:[0,1] \\rightarrow \\mathbb{R}$ by the equation $f_{n}(x)=x^{n}$. Show that the sequence $\\left(f_{n}(x)\\right)$ converges for each $x \\in[0,1]$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\nabbrev I : Set ℝ := Icc 0 1\n\ntheorem exercise_21_6a\n  (f : ℕ → I → ℝ )\n  (h : ∀ x n, f n x = x ^ n) :\n  ∀ x, ∃ y, Tendsto (λ n => f n x) atTop (𝓝 y) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Instances.Real\nimport Mathlib.Data.Real.Basic\n\ndef fn (n : ℕ) (x : ℝ) : ℝ := x ^ n\n\ntheorem fn_pointwise_converges_on_unit_interval :\n  ∀ x ∈ Set.Icc (0 : ℝ) 1, ∃ l : ℝ, Filter.Tendsto (λ n => fn n x) Filter.atTop (nhds l) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 32, end column None: expected token",
+                    "Error on line 7, start column 6, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Filter Topology\n\nnamespace Exercise\n\nvariable {X : Type*} [TopologicalSpace X]\n\n/-- Define \\( f_n : [0,1] \\to \\mathbb{R} \\) by the equation \\( f_n(x) = x^n \\). -/\ndef fn (x : X) (n : ℕ) : ℝ := x ^ n\n\n/-- Show that the sequence \\( (f_n(x)) \\) converges for each \\( x \\in [0,1] \\). -/\ntheorem convergence_of_fn (x : X) (hx : x ∈ Icc 0 1) : Convergent (λ n : ℕ, fn x n) :=sorry\n\nend Exercise\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 10, start column 30, end column 35: failed to synthesize\n  HPow X ℕ ?m.2124\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 13, start column 74, end column 75: unexpected token ','; expected '↦', '=>'"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "32": {
+        "nl": "Let $G$ be a group in which $(a b)^{3}=a^{3} b^{3}$ and $(a b)^{5}=a^{5} b^{5}$ for all $a, b \\in G$. Show that $G$ is abelian.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ndef exercise_2_2_5 {G : Type*} [Group G]\n  (h : ∀ (a b : G), (a * b) ^ 3 = a ^ 3 * b ^ 3 ∧ (a * b) ^ 5 = a ^ 5 * b ^ 5) :\n  CommGroup G :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Algebra.Group.Basic\n\ntheorem group_of_cube_and_fifth_powers_is_abelian\n  (G : Type*) [Group G]\n  (h3 : ∀ a b : G, (a * b)^3 = a^3 * b^3)\n  (h5 : ∀ a b : G, (a * b)^5 = a^5 * b^5) :\n  ∀ a b : G, a * b = b * a :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Group\n\ntheorem exercise_1_1_26 {G : Type*} [Group G]\n  (h3 : ∀ a b : G, (a * b) ^ 3 = a ^ 3 * b ^ 3)\n  (h5 : ∀ a b : G, (a * b) ^ 5 = a ^ 5 * b ^ 5) :\n  ∀ a b : G, a * b = b * a :=sorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "33": {
+        "nl": "Suppose $a, b \\in R^k$. Find $c \\in R^k$ and $r > 0$ such that $|x-a|=2|x-b|$ if and only if $| x - c | = r$. Prove that $3c = 4b - a$ and $3r = 2 |b - a|$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_1_19\n  (n : ℕ)\n  (a b c x : EuclideanSpace ℝ (Fin n))\n  (r : ℝ)\n  (h₁ : r > 0)\n  (h₂ : 3 • c = 4 • b - a)\n  (h₃ : 3 * r = 2 * ‖x - b‖)\n  : ‖x - a‖ = 2 * ‖x - b‖ ↔ ‖x - c‖ = r :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Real.Basic\nimport Mathlib.Analysis.NormedSpace.EuclideanDist\n\nopen Real\n\nvariable {k : Type*} [Fintype k] [DecidableEq k] [NormedAddCommGroup (k → ℝ)] [InnerProductSpace ℝ (k → ℝ)]\n\ntheorem exists_c_r_eq_sphere\n  (a b : k → ℝ) :\n  ∃ (c : k → ℝ) (r : ℝ), 0 < r ∧\n    (∀ x : k → ℝ, ‖x - a‖ = 2 * ‖x - b‖ ↔ ‖x - c‖ = r)\n    ∧ 3 • c = 4 • b - a\n    ∧ 3 * r = 2 * ‖b - a‖ :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 5, end column 9: unknown namespace 'Real'",
+                    "Error on line 6, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 10, start column 2, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Real LinearAlgebra\n\nvariables {k : Type*} [Fintype k] [AddCommGroup (ℝ^k)] [Module ℝ (ℝ^k)]\n\ntheorem exercise_1_5 (a b : ℝ^k) :\n  ∃ (c : ℝ^k) (r : ℝ), 0 < r ∧ ∀ x : ℝ^k, |x - a| = 2 * |x - b ↔ |x - c| = r ∧ 3 * c = 4 * b - a ∧ 3 * r = 2 * |b - a| :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 49, end column 52: failed to synthesize\n  HPow Type (Type u_1) ?m.32\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 5, start column 66, end column 69: failed to synthesize\n  HPow Type (Type u_1) ?m.77\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 8, start column 119, end column None: expected no space before"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "=",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "34": {
+        "nl": "If $s_{1}=\\sqrt{2}$, and $s_{n+1}=\\sqrt{2+\\sqrt{s_{n}}} \\quad(n=1,2,3, \\ldots),$ prove that $\\left\\{s_{n}\\right\\}$ converges, and that $s_{n}<2$ for $n=1,2,3, \\ldots$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\nnoncomputable def f : ℕ → ℝ\n| 0 => sqrt 2\n| (n + 1) => sqrt (2 + sqrt (f n))\n\ntheorem exercise_3_3\n  : ∃ (x : ℝ), Tendsto f atTop (𝓝 x) ∧ ∀ n, f n < 2 :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Real.Basic\nimport Mathlib.Topology.Sequences\n\nopen Real\n\ntheorem sequence_converges_and_bounded :\n  ∃ l : ℝ, Tendsto (fun n => Nat.recOn n (sqrt 2) (fun n sn => sqrt (2 + sqrt sn))) atTop (nhds l)\n  ∧ ∀ n : ℕ, Nat.recOn n (sqrt 2) (fun n sn => sqrt (2 + sqrt sn)) < 2 :=\nsorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 11, end column 98: function expected at\n  Tendsto\nterm has type\n  ?m.7",
+                    "Error on line 8, start column 26, end column 32: function expected at\n  sqrt\nterm has type\n  ?m.299",
+                    "Error on line 8, start column 47, end column 65: function expected at\n  sqrt\nterm has type\n  ?m.299"
+                ]
+            },
+            "OA2": 2
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Real\n\nvariable {n : ℕ}\n\ndef s (n : ℕ) : ℝ :=\n  if n = 0 then (2 : ℝ).sqrt else (2 + s (n - 1)).sqrt\n\ntheorem sequence_convergence_and_bound :\n  CauchySeq s ∧ ∀ n, s n < 2 :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 4, end column 5: fail to show termination for\n  s\nwith errors\nfailed to infer structural recursion:\nCannot use parameter n:\n  failed to eliminate recursive application\n    s (n - 1)\n\n\nfailed to compile definition, consider marking it as 'noncomputable' because it depends on 'Real.sqrt', and it does not have executable code"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "<",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "35": {
+        "nl": "Suppose that $|G| = pm$, where $p \\nmid m$ and $p$ is a prime. If $H$ is a normal subgroup of order $p$ in $G$, prove that $H$ is characteristic.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ntheorem exercise_2_5_30 {G : Type*} [Group G] [Fintype G]\n  {p m : ℕ} (hp : Nat.Prime p) (hp1 : ¬ p ∣ m) (hG : card G = p*m)\n  {H : Subgroup G} [Fintype H] [H.Normal] (hH : card H = p):\n  Subgroup.Characteristic H :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.OrderOfElement\nimport Mathlib.GroupTheory.Sylow\nimport Mathlib.GroupTheory.Subgroup.Basic\nimport Mathlib.GroupTheory.Subgroup.Characteristic\n\nvariable {G : Type*} [Group G] {p m : ℕ} (hp : Nat.Prime p) (hG : Fintype G) (hG_order : Fintype.card G = p * m) (hpm : ¬ p ∣ m)\nvariable (H : Subgroup G) (hHn : H.Normal) (hH : Fintype.card H = p)\n\ntheorem normal_subgroup_order_p_characteristic : Subgroup.Characteristic H :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 7, start column 64, end column None: expected token",
+                    "Error on line 9, start column 49, end column 74: unknown constant 'Unit'"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup\n\ntheorem exercise_11_4_1c {G : Type*} [Group G] [Fintype G]\n  (hG : card G = p * m) (hp : Fact p.Prime) (hH : IsNormal H)\n  (hH_order : card H = p) :\n  Characteristic G H :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 14, end column 20: failed to synthesize\n  Fintype H\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 8, start column 2, end column 20: function expected at\n  Characteristic ?m.907\nterm has type\n  Prop",
+                    "Error on line 6, start column 50, end column 60: function expected at\n  IsNormal\nterm has type\n  ?m.135",
+                    "Error on line 8, start column 17, end column 18: application type mismatch\n  Characteristic G\nargument\n  G\nhas type\n  Type u_1 : Type (u_1 + 1)\nbut is expected to have type\n  Subgroup ?m.613 : Type ?u.612"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "36": {
+        "nl": "Show that if $X$ is a Hausdorff space that is locally compact at the point $x$, then for each neighborhood $U$ of $x$, there is a neighborhood $V$ of $x$ such that $\\bar{V}$ is compact and $\\bar{V} \\subset U$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_29_10 {X : Type*}\n  [TopologicalSpace X] [T2Space X] (x : X)\n  (hx : ∃ U : Set X, x ∈ U ∧ IsOpen U ∧ (∃ K : Set X, U ⊂ K ∧ IsCompact K))\n  (U : Set X) (hU : IsOpen U) (hxU : x ∈ U) :\n  ∃ (V : Set X), IsOpen V ∧ x ∈ V ∧ IsCompact (closure V) ∧ closure V ⊆ U :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.Bases\nimport Mathlib.Topology.Separation\nimport Mathlib.Topology.CompactOpen\n\nvariable {X : Type*} [TopologicalSpace X]\n\ntheorem locally_compact_Hausdorff_nhds\n  (x : X) (hT2 : T2Space X) (h : LocallyCompactSpace X)\n  (U : Set X) (hxU : x ∈ U) (hU : IsOpen U) :\n  ∃ (V : Set X), x ∈ V ∧ IsOpen V ∧ (closure V).Compact ∧ closure V ⊆ U :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 9, start column 23, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_28_1 {X : Type*} [TopologicalSpace X] [HausdorffSpace X]\n  (hx : LocallyCompactAt X x) (U : Set X) (hU : x ∈ U) :\n  ∃ V : Set X, x ∈ V ∧ IsCompact (closure V) ∧ closure V ⊆ U :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 56, end column 72: invalid binder annotation, type is not a class instance\n  ?m.18\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "37": {
+        "nl": "Prove that if $H$ is a nontrivial normal subgroup of the solvable group $G$ then there is a nontrivial subgroup $A$ of $H$ with $A \\unlhd G$ and $A$ abelian.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_3_4_11 {G : Type*} [Group G] [IsSolvable G]\n  {H : Subgroup G} (hH : H ≠ ⊥) [H.Normal] :\n  ∃ A ≤ H, A.Normal ∧ ∀ a b : A, a*b = b*a :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.Solvable\nimport Mathlib.GroupTheory.Subgroup.Basic\nimport Mathlib.GroupTheory.Subgroup.Normal\n\nvariable {G : Type*} [Group G] [hG : IsSolvable G]\nvariable {H : Subgroup G} (hHntriv : H.Nontrivial) (hHnorm : H.Normal)\n\ntheorem exists_nontrivial_abelian_normal_subgroup_in_H :\n  ∃ (A : Subgroup G), A.Nontrivial ∧ A ≤ H ∧ A.Normal ∧ A.IsAbelian :=\nsorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 6, start column 14, end column 24: unknown constant 'Unit'",
+                    "Error on line 6, start column 37, end column 49: unknown constant 'Unit'",
+                    "Error on line 6, start column 61, end column 69: unknown constant 'Unit'",
+                    "Error on line 9, start column 2, end column None: expected token"
+                ]
+            },
+            "OA2": 3
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Subgroup\n\ntheorem exercise_11_1_18 {G : Type*} [Group G] [SolvableGroup G]\n  (H : Subgroup G) (hH : H ≠ ⊥) :\n  ∃ A : Subgroup G, A ≠ ⊥ ∧ A ≤ₗ G ∧ IsAbelian A :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 48, end column 63: invalid binder annotation, type is not a class instance\n  ?m.18\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "38": {
+        "nl": "Show that if $X$ has a countable dense subset, every collection of disjoint open sets in $X$ is countable.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_30_13 {X : Type*} [TopologicalSpace X]\n  (h : ∃ (s : Set X), Countable s ∧ Dense s) (U : Set (Set X))\n  (hU : ∀ (x y : Set X), x ∈ U → y ∈ U → x ≠ y → x ∩ y = ∅) :\n  Countable U :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Topology.Bases\nimport Topology.Separation\n\ntheorem countable_dense_disjoint_open_countable\n  {X : Type*} [TopologicalSpace X]\n  (h : ∃ D : Set X, D.Countable ∧ Dense D)\n  (A : Set (Set X)) (hA : ∀ U ∈ A, IsOpen U)\n  (h_disj : ∀ U V ∈ A, U ≠ V → Disjoint U V) :\n  A.Countable :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 11, end column 12: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_28_1 {X : Type*} [TopologicalSpace X]\n  (D : Set X) (hD : Dense D) (hD_countable : D.Countable)\n  (U : Set (Set X)) (hU : Disjoint U) (hU_open : ∀ u ∈ U, IsOpen u) :\n  U.Countable :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 26, end column 36: type expected, got\n  (Disjoint U : Set (Set X) → Prop)"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "39": {
+        "nl": "Show that there is an infinite number of solutions to $x^2 = -1$ in the quaternions.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ntheorem exercise_4_1_19 : Infinite {x : Quaternion ℝ | x^2 = -1} :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Complex.Basic\nimport Mathlib.Data.Quaternion\n\nopen Quaternion\n\ntheorem infinite_solutions_xsq_neg_one_in_quaternion :\n  Set.Infinite {x : ℍ | x * x = -1} :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 4, start column 5, end column 15: unknown namespace 'Quaternion'",
+                    "Error on line 7, start column 25, end column 27: unexpected token '*'; expected '=>'"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib.Algebra.Field.Basic\nimport Mathlib.Algebra.Ring.Quotient\nimport Mathlib.LinearAlgebra.Quaternion\n\ntheorem exercise_11_4_1c : ∃ x : Quaternion ℚ, x ^ 2 = -1 := sorry\ntheorem exercise_11_4_1d : Infinite (Set.range (fun n : ℤ => Quaternion.ofReal (show ℚ, from (n : ℚ)) * Quaternion.ofReal (show ℚ, from (n : ℚ)))) := sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 27, end column None: expected token",
+                    "Error on line 6, start column 86, end column 87: unexpected token ','; expected 'by' or 'from'"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "40": {
+        "nl": "Let $Z$ be the center of a group $G$. Prove that if $G / Z$ is a cyclic group, then $G$ is abelian and hence $G=Z$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\ntheorem exercise_6_1_14 (G : Type*) [Group G]\n  (hG : IsCyclic $ G ⧸ (center G)) :\n  center G = ⊤ :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import GroupTheory.Group.Basic\nimport GroupTheory.Subgroup.Basic\nimport GroupTheory.QuotientGroup\n\nopen Group\n\nvariable (G : Type*) [Group G]\n\ndef center (G : Type*) [Group G] : Subgroup G :=\n  { carrier := { z | ∀ g : G, z * g = g * z },\n    one_mem' := by simp,\n    mul_mem' := by\n      intros a b ha hb g\n      simp [ha g, hb g],\n    inv_mem' := by\n      intros a ha g\n      rw [←ha g]\n      simp }\n\ntheorem cyclic_quotient_center_abelian (Z : Subgroup G) (hZ : Z = center G)\n  (hcyc : ∃ (x : G), Subgroup.map (QuotientGroup.mk' Z) (Subgroup.closure {x}) = ⊤) :\n  (∀ a b : G, a * b = b * a) ∧ (Z = ⊤) :=\nsorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 10: unknown namespace 'Group'",
+                    "Error on line 7, start column 18, end column 19: unexpected token '*'; expected ')'",
+                    "Error on line 9, start column 20, end column 21: unexpected token '*'; expected ')'",
+                    "Error on line 20, start column 64, end column None: expected token"
+                ]
+            },
+            "OA2": 3
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Group\n\ntheorem exercise_1_1_26 {G : Type*} [Group G]\n  (hZ : Z G) (hGZ_cyclic : Cyclic (G / hZ)) :\n  Abelian G ∧ G = hZ :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 8, end column 11: function expected at\n  Z\nterm has type\n  ?m.9",
+                    "Error on line 6, start column 27, end column 42: function expected at\n  Cyclic\nterm has type\n  ?m.22",
+                    "Error on line 7, start column 2, end column 11: function expected at\n  Abelian\nterm has type\n  ?m.38"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "41": {
+        "nl": "Prove that $\\mathbb{Q}$ has no proper subgroups of finite index.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_3_2_21a (H : AddSubgroup ℚ) (hH : H ≠ ⊤) : H.index = 0 :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Data.Rat.Basic\nimport Mathlib.GroupTheory.Index\n\ntheorem Q_no_proper_finite_index_subgroups :\n  ¬ ∃ (H : AddSubgroup ℚ), H ≠ ⊤ ∧ AddSubgroup.index H < ⊤ :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 2, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Subgroup Fintype\n\ntheorem exercise_11_4_1a {G : Type*} [Group G] [IsAddCommGroup G]\n  (hG : IsIsomorphic G (AddGroup ℚ))\n  (hH : Subgroup G) (hfinite : Fintype.card (G / hH)) :\n  False :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 48, end column 64: invalid binder annotation, type is not a class instance\n  ?m.18\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "42": {
+        "nl": "If $f$ is a real continuous function defined on a closed set $E \\subset \\mathbb{R}$, prove that there exist continuous real functions $g$ on $\\mathbb{R}$ such that $g(x)=f(x)$ for all $x \\in E$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_4_5a\n  (f : ℝ → ℝ)\n  (E : Set ℝ)\n  (h₁ : IsClosed E)\n  (h₂ : ContinuousOn f E)\n  : ∃ (g : ℝ → ℝ), Continuous g ∧ ∀ x ∈ E, f x = g x :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.ContinuousFunction.Basic\nimport Mathlib.Topology.Separation\nimport Mathlib.Data.Real.Basic\n\ntheorem continuous_extension_exists\n  (E : Set ℝ) (hE : IsClosed E)\n  (f : E → ℝ) (hf : ContinuousOn f E) :\n  ∃ g : ℝ → ℝ, Continuous g ∧ ∀ x ∈ E, g x = f x :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 2, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_1_1_18 {E : Set ℝ} (hE : IsClosed E)\n  (f : E → ℝ) (hf : Continuous f) :\n  ∃ g : ℝ → ℝ, Continuous g ∧ ∀ x ∈ E, g x = f x :=sorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 47, end column 48: application type mismatch\n  f x\nargument\n  x\nhas type\n  ℝ : Type\nbut is expected to have type\n  ↑E : Type"
+                ]
+            },
+            "OA2": 5
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                "<",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "<",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "43": {
+        "nl": "Show that every linear map from a one-dimensional vector space to itself is multiplication by some scalar. More precisely, prove that if $\\operatorname{dim} V=1$ and $T \\in \\mathcal{L}(V, V)$, then there exists $a \\in \\mathbf{F}$ such that $T v=a v$ for all $v \\in V$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Complex Polynomial LinearMap FiniteDimensional Module Module.End\nopen scoped BigOperators\n\ntheorem exercise_3_1 {F V : Type*}\n  [AddCommGroup V] [Field F] [Module F V] [FiniteDimensional F V]\n  (T : V →ₗ[F] V) (hT : finrank F V = 1) :\n  ∃ c : F, ∀ v : V, T v = c • v :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import LinearAlgebra.Basic\n\nvariable {F : Type*} [Field F]\nvariable {V : Type*} [AddCommGroup V] [Module F V]\n\ntheorem linear_map_one_dim_mul_scalar\n  (h : FiniteDimensional.finrank F V = 1)\n  (T : V →ₗ[F] V) :\n  ∃ a : F, ∀ v : V, T v = a • v :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 3, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 4, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 7, start column 37, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib.Algebra.Module.Basic\nimport Mathlib.LinearAlgebra.VectorSpace\nimport Mathlib.LinearAlgebra.Basis\n\nnamespace LinearMap\n\nvariable {F : Type*} [Field F] {V : Type*} [AddCommGroup V] [Module F V]\n\ntheorem exercise_18_1 (V : Type*) [AddCommGroup V] [Module F V] (hV : Dim F V = 1)\n  (T : LinearMap V V) : ∃ a : F, ∀ v : V, T v = a • v :=sorry\n\nend LinearMap\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 18, end column 19: unexpected token '*'; expected '}'",
+                    "Error on line 9, start column 31, end column 32: unexpected token '*'; expected ')'"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "44": {
+        "nl": "Suppose $X$ is a nonempty complete metric space, and $\\left\\{G_{n}\\right\\}$ is a sequence of dense open sets of $X$. Prove Baire's theorem, namely, that $\\bigcap_{1}^{\\infty} G_{n}$ is not empty.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_3_22 (X : Type*) [MetricSpace X] [CompleteSpace X]\n  (G : ℕ → Set X) (hG : ∀ n, IsOpen (G n) ∧ Dense (G n)) :\n  ∃ x, ∀ n, x ∈ G n :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Topology.MetricSpace.Basic\nimport Mathlib.Topology.Bases\nimport Mathlib.Topology.MetricSpace.Baire\n\ntheorem baire_category_theorem\n  {X : Type*} [MetricSpace X] [Nonempty X] [CompleteSpace X]\n  (G : ℕ → Set X) (hG_open : ∀ n, IsOpen (G n)) (hG_dense : ∀ n, Dense (G n)) :\n  (⋂ n, G n).Nonempty :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 11, end column 12: unexpected token '*'; expected '}'"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\ntheorem baires_theorem {X : Type*} [MetricSpace X] [CompleteSpace X]\n  (hX : Nonempty X) (G : ℕ → Set X) (hG : ∀ n, DenseOpen G n) :\n  Nonempty (Inter (G '' Nat.range)) :=sorry\n",
+            "OA": 3,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 24, end column 33: unknown constant 'Nat.range'",
+                    "Error on line 7, start column 47, end column 60: function expected at\n  DenseOpen\nterm has type\n  ?m.231"
+                ]
+            },
+            "OA2": 3
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "45": {
+        "nl": "Assume that $f$ is a continuous real function defined in $(a, b)$ such that $f\\left(\\frac{x+y}{2}\\right) \\leq \\frac{f(x)+f(y)}{2}$ for all $x, y \\in(a, b)$. Prove that $f$ is convex.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_4_24 {f : ℝ → ℝ}\n  (hf : Continuous f) (a b : ℝ) (hab : a < b)\n  (h : ∀ x y : ℝ, a < x → x < b → a < y → y < b → f ((x + y) / 2) ≤ (f x + f y) / 2) :\n  ConvexOn ℝ (Set.Ioo a b) f :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.Convex.Function\nimport Mathlib.Topology.ContinuousFunction.Basic\n\nvariable {a b : ℝ} (f : ℝ → ℝ)\n\ntheorem midpoint_convex_of_continuous\n  (hcont : ContinuousOn f (Set.Ioo a b))\n  (hmid : ∀ x y ∈ Set.Ioo a b, f ((x + y) / 2) ≤ (f x + f y) / 2) :\n  ConvexOn (Set.Ioo a b) f :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 16, end column None: expected token"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Set TopologicalSpace\nopen scoped Topology\n\ntheorem exercise_1_1_28 {α : Type*} [LinearOrderedField α] {f : α → ℝ}\n  (hf : Continuous f)\n  (h : ∀ x y, x < y → x ∈ Ioo a b → y ∈ Ioo a b → f ((x + y) / 2) ≤ (f x + f y) / 2) :\n  ConvexOn f (Ioo a b) :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 37, end column 57: invalid binder annotation, type is not a class instance\n  LinearOrderedField α\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "46": {
+        "nl": "Let $R$ be a ring, with $M$ an ideal of $R$. Suppose that every element of $R$ which is not in $M$ is a unit of $R$. Prove that $M$ is a maximal ideal and that moreover it is the only maximal ideal of $R$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\ntheorem exercise_10_7_10 {R : Type*} [Ring R]\n  (M : Ideal R) (hM : ∀ (x : R), x ∉ M → IsUnit x)\n  (hProper : ∃ x : R, x ∉ M) :\n  IsMaximal M ∧ ∀ (N : Ideal R), IsMaximal N → N = M :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Algebra.Ring.Basic\nimport Mathlib.RingTheory.Ideal.Basic\nimport Mathlib.RingTheory.Ideal.Operations\n\nvariable {R : Type*} [CommRing R] (M : Ideal R)\n\ntheorem unique_maximal_of_nonmem_unit\n  (h : ∀ x : R, x ∉ M → IsUnit x) :\n  (Ideal.IsMaximal M) ∧ (∀ N : Ideal R, Ideal.IsMaximal N → N = M) :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Ideal\n\ntheorem exercise_11_4_1c {R : Type*} [Ring R] (M : Ideal R)\n  (h : ∀ x : R, x ∉ M → IsUnit x) :\n  IsMaximalIdeal M ∧ ∀ N : Ideal R, IsMaximalIdeal N → M = N :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 2, end column 18: function expected at\n  IsMaximalIdeal\nterm has type\n  ?m.567",
+                    "Error on line 7, start column 36, end column 52: function expected at\n  IsMaximalIdeal\nterm has type\n  ?m.567"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "47": {
+        "nl": "If $x$ and $g$ are elements of the group $G$, prove that $|x|=\\left|g^{-1} x g\\right|$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_1_1_22a {G : Type*} [Group G] (x g : G) :\n  orderOf x = orderOf (g⁻¹ * x * g) :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.OrderOfElement\n\nvariable {G : Type*} [Group G]\n\ntheorem order_conjugate_eq_order (x g : G) : orderOf (g⁻¹ * x * g) = orderOf x :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\ntheorem exercise_1_1_26 {G : Type*} [Group G] (x g : G) :\n  Order x = Order (g⁻¹ * x * g) :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 7, start column 2, end column 9: function expected at\n  Order\nterm has type\n  ?m.14",
+                    "Error on line 7, start column 12, end column 31: function expected at\n  Order\nterm has type\n  ?m.14"
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "48": {
+        "nl": "Show that any subgroup of order $p^{n-1}$ in a group $G$ of order $p^n$ is normal in $G$.",
+        "human": {
+            "fl": "import Mathlib\n\nopen Fintype Set Real Ideal Polynomial\nopen scoped BigOperators\n\ntheorem exercise_2_11_22 {p : ℕ} {n : ℕ} {G : Type*} [Fintype G]\n  [Group G] (hp : Nat.Prime p) (hG : card G = p ^ n) {K : Subgroup G}\n  [Fintype K] (hK : card K = p ^ (n-1)) :\n  K.Normal :=sorry",
+            "OA": 5,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 5
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.GroupTheory.OrderOfElement\nimport Mathlib.GroupTheory.Sylow\n\nvariable {G : Type*} [Group G] {p n : ℕ} [hp : Fact p.Prime]\n\ntheorem subgroup_of_order_p_pow_n_sub_one_normal\n  (hG : Fintype G) (hG_order : Fintype.card G = p ^ n)\n  (H : Subgroup G) (hH : Fintype.card H = p ^ (n - 1)) :\n  Normal H :=\nsorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 8, start column 25, end column 39: failed to synthesize\n  Fintype ↥H\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+                    "Error on line 9, start column 2, end column 10: function expected at\n  Normal\nterm has type\n  ?m.387"
+                ]
+            },
+            "OA2": 4
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup\n\ntheorem exercise_1_1_28 {G : Type*} [Group G] [Fintype G]\n  (hG : card G = p ^ n) {H : Subgroup G} (hH : card H = p ^ (n - 1)) :\n  Normal H :=sorry\n",
+            "OA": 4,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 47, end column 53: failed to synthesize\n  Fintype ↥H\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command."
+                ]
+            },
+            "OA2": 4
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                ">",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                "=",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    },
+    "49": {
+        "nl": "Suppose $a \\in R^{1}, f$ is a twice-differentiable real function on $(a, \\infty)$, and $M_{0}, M_{1}, M_{2}$ are the least upper bounds of $|f(x)|,\\left|f^{\\prime}(x)\\right|,\\left|f^{\\prime \\prime}(x)\\right|$, respectively, on $(a, \\infty)$. Prove that $M_{1}^{2} \\leq 4 M_{0} M_{2} .$",
+        "human": {
+            "fl": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\ntheorem exercise_5_15 {f : ℝ → ℝ} (a M0 M1 M2 : ℝ)\n  (hf' : DifferentiableOn ℝ f (Set.Ici a))\n  (hf'' : DifferentiableOn ℝ (deriv f) (Set.Ici a))\n  (hM0 : M0 = sSup {(|f x|) | x ∈ (Set.Ici a)})\n  (hM1 : M1 = sSup {(|deriv f x|) | x ∈ (Set.Ici a)})\n  (hM2 : M2 = sSup {(|deriv (deriv f) x|) | x ∈ (Set.Ici a)}) :\n  (M1 ^ 2) ≤ 4 * M0 * M2 :=sorry",
+            "OA": 4,
+            "FV": {
+                "score": 1,
+                "error_details": []
+            },
+            "OA2": 4
+        },
+        "gpt-4.1": {
+            "fl": "import Mathlib.Analysis.Calculus.Deriv\nimport Mathlib.Topology.Basic\nimport Mathlib.Data.Real.Basic\n\nopen Set\n\ntheorem MVT_inequality\n  (a : ℝ)\n  (f : ℝ → ℝ)\n  (h_diff : ∀ x ∈ Ioi a, DifferentiableAt ℝ f x)\n  (h_diff2 : ∀ x ∈ Ioi a, DifferentiableAt ℝ (deriv f) x)\n  (M0 M1 M2 : ℝ)\n  (hM0 : ∀ x ∈ Ioi a, |f x| ≤ M0)\n  (hM1 : ∀ x ∈ Ioi a, |deriv f x| ≤ M1)\n  (hM2 : ∀ x ∈ Ioi a, |deriv (deriv f) x| ≤ M2)\n  (hM0_sup : ∀ ε > 0, ∃ x ∈ Ioi a, M0 - ε < |f x|)\n  (hM1_sup : ∀ ε > 0, ∃ x ∈ Ioi a, M1 - ε < |deriv f x|)\n  (hM2_sup : ∀ ε > 0, ∃ x ∈ Ioi a, M2 - ε < |deriv (deriv f) x|) :\n  M1^2 ≤ 4 * M0 * M2 :=\nsorry\n",
+            "OA": 5,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 5, start column 5, end column 8: unknown namespace 'Set'",
+                    "Error on line 10, start column 16, end column None: expected token"
+                ]
+            },
+            "OA2": 5
+        },
+        "qwen-2.5": {
+            "fl": "import Mathlib\n\nopen Function Fintype Subgroup Ideal\nopen scoped Topology\n\ntheorem exercise_9_1_18 {R : Type*} [LinearOrderedField R] [Archimedean R]\n  (a : R) (f : R → ℝ) (hf1 : DifferentiableAt (𝓤 (𝓡 a)) f)\n  (hf2 : TwiceDifferentiable (𝓤 (𝓡 a)) f)\n  (M0 M1 M2 : ℝ) (hM0 : ∀ x, x > a → |f x| ≤ M0)\n  (hM1 : ∀ x, x > a → |f x⁻¹| ≤ M1)\n  (hM2 : ∀ x, x > a → |f'' x| ≤ M2) :\n  M1 ^ 2 ≤ 4 * M0 * M2 :=sorry\n",
+            "OA": 2,
+            "FV": {
+                "score": 0,
+                "error_details": [
+                    "Error on line 6, start column 37, end column 57: invalid binder annotation, type is not a class instance\n  LinearOrderedField R\nuse the command `set_option checkBinderAnnotations false` to disable the check"
+                ]
+            },
+            "OA2": 2
+        },
+        "annotator1_pairs": [
+            [
+                "human",
+                "<",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ],
+        "annotator2_pairs": [
+            [
+                "human",
+                "=",
+                "gpt-4.1"
+            ],
+            [
+                "human",
+                ">",
+                "qwen-2.5"
+            ],
+            [
+                "gpt-4.1",
+                ">",
+                "qwen-2.5"
+            ]
+        ]
+    }
+}

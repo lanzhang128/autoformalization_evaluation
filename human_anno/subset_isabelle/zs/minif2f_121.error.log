@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 8, 10]
+errors details: ['Error on line 5, start offset 41, end offset 51: Undefined type name: "real"\\<^here>\nFailed to parse type', 'Error on line 8, start offset 126, end offset 131: Type unification failed: Clash of types "_ set" and "_ \\<Rightarrow> _"\n\nType error in application: incompatible operand type\n\nOperator:  sum :: (??\'a \\<Rightarrow> ??\'b) \\<Rightarrow> ??\'a set \\<Rightarrow> ??\'b\nOperand:\n  set (filter (\\<lambda>x. f x = 10) [- sqrt 1 - 5, sqrt 1 - 5, (10 + 8) / 3]) ::\n  ??\'c set\n', 'Error on line 10, start offset 230, end offset 235: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 1.44s

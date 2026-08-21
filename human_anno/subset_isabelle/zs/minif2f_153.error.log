@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 6, 9]
+errors details: ['Error on line 5, start offset 49, end offset 54: Outer syntax error\\<^here>: proposition expected,\nbut end-of-input\\<^here> was found', 'Error on line 6, start offset 85, end offset 88: Outer syntax error\\<^here>: command expected,\nbut natural number 3\\<^here> was found', 'Error on line 9, start offset 155, end offset 160: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 2.26s

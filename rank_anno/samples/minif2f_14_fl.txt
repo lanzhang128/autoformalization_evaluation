@@ -1,0 +1,25 @@
+FL1:
+import Mathlib.Data.Complex.Basic
+
+theorem complex_square_plus_49_factorization (x : ℂ) : x ^ 2 + 49 = (x + 7 * Complex.I) * (x - 7 * Complex.I) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Complex
+
+theorem complex_identity
+  (x : Complex ℚ) :
+  x^2 + 49 = (x + 7 * I) * (x - 7 * I) := sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem algebra_2complexrootspoly_xsqp49eqxp7itxpn7i
+  (x : ℂ) :
+  x^2 + 49 = (x + (7 * Complex.I)) * (x + (-7 * Complex.I)) := sorry

@@ -1,0 +1,31 @@
+FL1:
+import Mathlib.Data.Real.Basic
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+
+theorem solution_log_base_eq_eight_sevenths :
+  ∃ x b : ℝ, 7^(x + 7) = 8^x ∧ x = Real.logb b (7^7) ∧ b = 8/7 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+-- Error: Real^Real
+-- theorem amc12a_2010_p11
+--   (x b : ℝ)
+--   (h₀ : 0 < b)
+--   (h₁ : (7 : ℝ)^(x + 7) = 8^x)
+--   (h₂ : x = Real.logb b (7^7)) :
+--   b = 8/7 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc10a_2000_p24
+  (x : ℝ)
+  (h₀ : 7 ^ (x + 7) = 8 ^ x) :
+  x = log (8 / 7) 7 ^ 7 := sorry

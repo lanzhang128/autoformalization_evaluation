@@ -1,0 +1,24 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_102 :
+  ( Ceiling (sqrt 27) ) - ( Floor (sqrt 26) ) = 1 := sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_algebra_151 :
+  Int.ceil (Real.sqrt 27) - Int.floor (Real.sqrt 26) = 1 := sorry
+
+FL3:
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Nat.Floor
+
+theorem ceil_sqrt_27_minus_floor_sqrt_26_eq_one : 
+  ⌈Real.sqrt 27⌉₊ - ⌊Real.sqrt 26⌋₊ = 1 :=
+sorry

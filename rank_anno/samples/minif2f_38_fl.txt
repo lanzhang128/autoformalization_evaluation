@@ -1,0 +1,26 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_155 :
+  Finset.card (Finset.filter (λ x => x % 19 = 7) (Finset.Icc 100 999)) = 48 := sorry
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_congruence_count
+  (h₀ : 100 ≤ n ∧ n ≤ 999) :
+  ∃! n : ℕ, n % 19 = 7 := sorry
+theorem count_three_digit_congruent_to_seven_mod_nineteen :
+  Finset.card { n // 100 ≤ n ∧ n ≤ 999 ∧ n % 19 = 7 } = 48 := sorry
+
+
+FL3:
+import Mathlib.Data.Nat.Basic
+
+theorem num_three_digit_integers_congruent_7_mod_19 : 
+  Nat.card { n : ℕ | 100 ≤ n ∧ n ≤ 999 ∧ n % 19 = 7 } = 48 :=
+sorry

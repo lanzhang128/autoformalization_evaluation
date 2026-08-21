@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 9]
+errors details: ["Error on line 5, start offset 41, end offset 46: Type unification failed: No type arity nat :: inverse\n\nType error in application: incompatible operand type\n\nOperator:  sum (\\<lambda>k. 1 / ((k + 1) * (k + 2))) :: ??'a set \\<Rightarrow> ??'a\nOperand:   {0..<n} :: nat set\n", 'Error on line 9, start offset 161, end offset 166: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 1.44s

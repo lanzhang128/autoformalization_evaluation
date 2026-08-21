@@ -1,0 +1,33 @@
+FL1:
+import Mathlib.Algebra.Group.Basic
+
+variable (G : Type*) [Group G]
+
+theorem inv_map_is_hom_iff_abelian :
+  (∀ g h : G, (g * h)⁻¹ = g⁻¹ * h⁻¹) ↔ (∀ g h : G, g * h = h * g) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_1_6_17 {G : Type*} [Group G] (f : G → G)
+  (hf : f = λ g => g⁻¹) :
+  ∀ x y : G, f x * f y = f (x*y) ↔ ∀ x y : G, x*y = y*x :=sorry
+
+FL3:
+import Mathlib
+
+open Function Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_1_1_26 {G : Type*} [Group G]
+  (inv_hom : ∀ g₁ g₂ : G, (g₁ * g₂)⁻¹ = g₁⁻¹ * g₂⁻¹) :
+  Group.IsAbelian G :=sorry
+
+theorem exercise_1_1_26b {G : Type*} [Group G]
+  (h : Group.IsAbelian G) :
+  ∀ g₁ g₂ : G, (g₁ * g₂)⁻¹ = g₁⁻¹ * g₂⁻¹ :=sorry

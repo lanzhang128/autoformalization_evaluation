@@ -1,0 +1,28 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+-- Error: Real^Real
+-- theorem amc12a_2016_p2
+--   (x : ℝ)
+--   (h₀ : (10:ℝ)^x * 100^(2 * x) = 1000^5) :
+--   x = 3 := sorry
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc10a_2001_p1
+  (x : ℝ) :
+  10^x * 100^(2 * x) = 1000^5 ↔ x = 3 := sorry
+
+
+FL3:
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic
+
+theorem ten_pow_x_mul_hundred_pow_2x_eq_thousand_pow_5_has_solution :
+  ∃ x : ℝ, 10 ^ x * 100 ^ (2 * x) = 1000 ^ 5 ∧ x = 3 :=
+sorry

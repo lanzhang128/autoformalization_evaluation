@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open Subgroup
+
+theorem exercise_11_1_18 {G : Type*} [Group G] [SolvableGroup G]
+  (H : Subgroup G) (hH : H ≠ ⊥) :
+  ∃ A : Subgroup G, A ≠ ⊥ ∧ A ≤ₗ G ∧ IsAbelian A :=sorry
+
+
+FL2:
+import Mathlib.GroupTheory.Solvable
+import Mathlib.GroupTheory.Subgroup.Basic
+import Mathlib.GroupTheory.Subgroup.Normal
+
+variable {G : Type*} [Group G] [hG : IsSolvable G]
+variable {H : Subgroup G} (hHntriv : H.Nontrivial) (hHnorm : H.Normal)
+
+theorem exists_nontrivial_abelian_normal_subgroup_in_H :
+  ∃ (A : Subgroup G), A.Nontrivial ∧ A ≤ H ∧ A.Normal ∧ A.IsAbelian :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_3_4_11 {G : Type*} [Group G] [IsSolvable G]
+  {H : Subgroup G} (hH : H ≠ ⊥) [H.Normal] :
+  ∃ A ≤ H, A.Normal ∧ ∀ a b : A, a*b = b*a :=sorry

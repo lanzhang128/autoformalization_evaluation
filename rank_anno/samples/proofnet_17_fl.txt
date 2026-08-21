@@ -1,0 +1,31 @@
+FL1:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_32_2 {X : Type*} [TopologicalSpace X] [NormalSpace X]
+  (A B : Set X) (hAB : Disjoint A B) (hA : IsClosed A) (hB : IsClosed B) :
+  ∃ U V : Set X, IsClosed U ∧ IsClosed V ∧ U ⊆ A ∧ V ⊆ B ∧ Disjoint (closure U) (closure V) :=sorry
+
+
+FL2:
+import Mathlib.Topology.Separation
+
+theorem normal_disjoint_closed_have_disjoint_closure_neighborhoods
+  {X : Type*} [TopologicalSpace X] [NormalSpace X]
+  (A B : Set X) (hA : IsClosed A) (hB : IsClosed B) (h_disj : Disjoint A B) :
+  ∃ U V : Set X, IsOpen U ∧ IsOpen V ∧ A ⊆ U ∧ B ⊆ V ∧ Disjoint (closure U) (closure V) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_31_2 {X : Type*}
+  [TopologicalSpace X] [NormalSpace X] {A B : Set X}
+  (hA : IsClosed A) (hB : IsClosed B) (hAB : Disjoint A B) :
+  ∃ (U V : Set X), IsOpen U ∧ IsOpen V ∧ A ⊆ U ∧ B ⊆ V ∧ closure U ∩ closure V = ∅ :=sorry

@@ -1,0 +1,29 @@
+FL1:
+import Mathlib
+
+open Function
+
+theorem exercise_7_4_1 {α β γ : Type*} [MetricSpace α] [MetricSpace β] [MetricSpace γ]
+  (f : α → β) (g : β → γ) (hf : UniformlyContinuous f) (hg : UniformlyContinuous g) :
+  UniformlyContinuous (g ∘ f) :=sorry
+
+
+FL2:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_4_12
+  {α β γ : Type*} [UniformSpace α] [UniformSpace β] [UniformSpace γ]
+  {f : α → β} {g : β → γ}
+  (hf : UniformContinuous f) (hg : UniformContinuous g) :
+  UniformContinuous (g ∘ f) :=sorry
+
+FL3:
+import Mathlib.Topology.UniformSpace.UniformConvergence
+
+theorem uniformContinuous.comp {α β γ : Type*} [UniformSpace α] [UniformSpace β] [UniformSpace γ]
+  {f : β → γ} {g : α → β} (hf : UniformContinuous f) (hg : UniformContinuous g) :
+  UniformContinuous (f ∘ g) :=
+sorry

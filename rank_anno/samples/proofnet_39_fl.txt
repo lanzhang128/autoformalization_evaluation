@@ -1,0 +1,26 @@
+FL1:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+theorem exercise_4_1_19 : Infinite {x : Quaternion ℝ | x^2 = -1} :=sorry
+
+FL2:
+import Mathlib.Data.Complex.Basic
+import Mathlib.Data.Quaternion
+
+open Quaternion
+
+theorem infinite_solutions_xsq_neg_one_in_quaternion :
+  Set.Infinite {x : ℍ | x * x = -1} :=
+sorry
+
+
+FL3:
+import Mathlib.Algebra.Field.Basic
+import Mathlib.Algebra.Ring.Quotient
+import Mathlib.LinearAlgebra.Quaternion
+
+theorem exercise_11_4_1c : ∃ x : Quaternion ℚ, x ^ 2 = -1 := sorry
+theorem exercise_11_4_1d : Infinite (Set.range (fun n : ℤ => Quaternion.ofReal (show ℚ, from (n : ℚ)) * Quaternion.ofReal (show ℚ, from (n : ℚ)))) := sorry

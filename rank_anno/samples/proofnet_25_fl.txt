@@ -1,0 +1,33 @@
+FL1:
+import Mathlib
+
+open Filter Real Function
+
+theorem exercise_3_63b (p : ℝ) (hp : p ≤ 1) :
+  ¬ Tendsto (λ k : ℕ, 1 / (k * (log k) ^ p)) atTop (𝓝 (0 : ℝ)) :=sorry
+
+
+FL2:
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Nat.Basic
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Topology.Instances.Real
+import Mathlib.Analysis.SpecificLimits.Normed
+
+open Real
+
+theorem sum_one_div_k_logk_p_diverges {p : ℝ} (hp : p ≤ 1) :
+  ¬ Summable (λ k : ℕ, if k ≥ 2 then 1 / (k * (log k) ^ p) else 0) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Filter Real Function
+open scoped Topology
+
+theorem exercise_3_63b (p : ℝ) (f : ℕ → ℝ) (hp : p ≤ 1)
+  (h : f = λ (k : ℕ) => (1 : ℝ) / (k * (log k) ^ p)) :
+  ¬ ∃ l, Tendsto f atTop (𝓝 l) :=sorry

@@ -1,0 +1,38 @@
+FL1:
+import Mathlib
+
+open Filter Real
+
+variable {n : ℕ}
+
+def s (n : ℕ) : ℝ :=
+  if n = 0 then (2 : ℝ).sqrt else (2 + s (n - 1)).sqrt
+
+theorem sequence_convergence_and_bound :
+  CauchySeq s ∧ ∀ n, s n < 2 :=sorry
+
+
+FL2:
+import Mathlib.Data.Real.Basic
+import Mathlib.Topology.Sequences
+
+open Real
+
+theorem sequence_converges_and_bounded :
+  ∃ l : ℝ, Tendsto (fun n => Nat.recOn n (sqrt 2) (fun n sn => sqrt (2 + sqrt sn))) atTop (nhds l)
+  ∧ ∀ n : ℕ, Nat.recOn n (sqrt 2) (fun n sn => sqrt (2 + sqrt sn)) < 2 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+noncomputable def f : ℕ → ℝ
+| 0 => sqrt 2
+| (n + 1) => sqrt (2 + sqrt (f n))
+
+theorem exercise_3_3
+  : ∃ (x : ℝ), Tendsto f atTop (𝓝 x) ∧ ∀ n, f n < 2 :=sorry

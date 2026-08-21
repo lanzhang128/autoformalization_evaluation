@@ -1,0 +1,35 @@
+FL1:
+import Mathlib.Topology.ContinuousFunction.Basic
+import Mathlib.Topology.Separation
+import Mathlib.Data.Real.Basic
+
+theorem continuous_extension_exists
+  (E : Set ℝ) (hE : IsClosed E)
+  (f : E → ℝ) (hf : ContinuousOn f E) :
+  ∃ g : ℝ → ℝ, Continuous g ∧ ∀ x ∈ E, g x = f x :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Function Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_1_1_18 {E : Set ℝ} (hE : IsClosed E)
+  (f : E → ℝ) (hf : Continuous f) :
+  ∃ g : ℝ → ℝ, Continuous g ∧ ∀ x ∈ E, g x = f x :=sorry
+
+
+FL3:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_4_5a
+  (f : ℝ → ℝ)
+  (E : Set ℝ)
+  (h₁ : IsClosed E)
+  (h₂ : ContinuousOn f E)
+  : ∃ (g : ℝ → ℝ), Continuous g ∧ ∀ x ∈ E, f x = g x :=sorry

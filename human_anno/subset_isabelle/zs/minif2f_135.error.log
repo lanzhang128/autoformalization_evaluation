@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 7]
+errors details: ['Error on line 5, start offset 41, end offset 46: Inner lexical error\\<^here>\nFailed to parse prop', 'Error on line 7, start offset 137, end offset 142: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 2.26s

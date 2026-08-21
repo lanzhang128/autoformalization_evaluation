@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [7]
+errors details: ['Error on line 7, start offset 147, end offset 149: Failed to finish proof\\<^here>:\ngoal (1 subgoal):\n 1. (1 + (139 - 1)) mod 11 + 1 = 7']
+isabelle inference time: 2.23s

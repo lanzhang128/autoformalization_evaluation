@@ -1,0 +1,50 @@
+FL1:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_5_15 {f : ℝ → ℝ} (a M0 M1 M2 : ℝ)
+  (hf' : DifferentiableOn ℝ f (Set.Ici a))
+  (hf'' : DifferentiableOn ℝ (deriv f) (Set.Ici a))
+  (hM0 : M0 = sSup {(|f x|) | x ∈ (Set.Ici a)})
+  (hM1 : M1 = sSup {(|deriv f x|) | x ∈ (Set.Ici a)})
+  (hM2 : M2 = sSup {(|deriv (deriv f) x|) | x ∈ (Set.Ici a)}) :
+  (M1 ^ 2) ≤ 4 * M0 * M2 :=sorry
+
+FL2:
+import Mathlib.Analysis.Calculus.Deriv
+import Mathlib.Topology.Basic
+import Mathlib.Data.Real.Basic
+
+open Set
+
+theorem MVT_inequality
+  (a : ℝ)
+  (f : ℝ → ℝ)
+  (h_diff : ∀ x ∈ Ioi a, DifferentiableAt ℝ f x)
+  (h_diff2 : ∀ x ∈ Ioi a, DifferentiableAt ℝ (deriv f) x)
+  (M0 M1 M2 : ℝ)
+  (hM0 : ∀ x ∈ Ioi a, |f x| ≤ M0)
+  (hM1 : ∀ x ∈ Ioi a, |deriv f x| ≤ M1)
+  (hM2 : ∀ x ∈ Ioi a, |deriv (deriv f) x| ≤ M2)
+  (hM0_sup : ∀ ε > 0, ∃ x ∈ Ioi a, M0 - ε < |f x|)
+  (hM1_sup : ∀ ε > 0, ∃ x ∈ Ioi a, M1 - ε < |deriv f x|)
+  (hM2_sup : ∀ ε > 0, ∃ x ∈ Ioi a, M2 - ε < |deriv (deriv f) x|) :
+  M1^2 ≤ 4 * M0 * M2 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Function Fintype Subgroup Ideal
+open scoped Topology
+
+theorem exercise_9_1_18 {R : Type*} [LinearOrderedField R] [Archimedean R]
+  (a : R) (f : R → ℝ) (hf1 : DifferentiableAt (𝓤 (𝓡 a)) f)
+  (hf2 : TwiceDifferentiable (𝓤 (𝓡 a)) f)
+  (M0 M1 M2 : ℝ) (hM0 : ∀ x, x > a → |f x| ≤ M0)
+  (hM1 : ∀ x, x > a → |f x⁻¹| ≤ M1)
+  (hM2 : ∀ x, x > a → |f'' x| ≤ M2) :
+  M1 ^ 2 ≤ 4 * M0 * M2 :=sorry

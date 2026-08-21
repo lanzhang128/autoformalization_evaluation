@@ -1,0 +1,27 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_algebra_55
+  (q p : ℝ)
+  (h₀ : q = 2 - 4 + 6 - 8 + 10 - 12 + 14)
+  (h₁ : p = 3 - 6 + 9 - 12 + 15 - 18 + 21) :
+  q / p = 2 / 3 := sorry
+
+FL2:
+import Mathlib.Data.Rat.Basic
+
+theorem alternating_fraction_eq_two_thirds :
+  (2 - 4 + 6 - 8 + 10 - 12 + 14 : ℚ) / (3 - 6 + 9 - 12 + 15 - 18 + 21) = 2/3 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem fraction_simplification
+  (h₀ : 3 ≠ 0) :
+  (2 - 4 + 6 - 8 + 10 - 12 + 14) / (3 - 6 + 9 - 12 + 15 - 18 + 21) = 2 / 3 := sorry

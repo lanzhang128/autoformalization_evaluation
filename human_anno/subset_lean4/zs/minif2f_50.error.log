@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [6]
+errors details: ["Error on line 6, start column 21, end column 67: invalid field 'sum', the environment does not contain 'Finset.sum'\n  range 119\nhas type\n  Finset ℕ"]
+lean inference time: 1.50s

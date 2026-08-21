@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4]
+errors details: ['Error on line 4, start offset 39, end offset 46: Undefined type name: "real"\\<^here>\nFailed to parse type']
+isabelle inference time: 1.44s

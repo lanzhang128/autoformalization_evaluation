@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem trigonometry_sum_cos_sin
+  (x : ℝ)
+  (h₀ : x = ∑ i in range 44, cos (i.toNat) * 1° / (∑ i in range 44, sin (i.toNat) * 1°)) :
+  (100 * x).floor = 241 := sorry
+
+
+FL2:
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Real.Trig
+import Mathlib.Data.Nat.Floor
+
+theorem greatest_integer_100x_eq_241 :
+  let x := (∑ n in Finset.Icc 1 44, Real.cos (n * Real.pi / 180))
+         / (∑ n in Finset.Icc 1 44, Real.sin (n * Real.pi / 180)) in
+  Nat.floor (100 * x) = 241 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem aime_1997_p11
+  (x : ℝ)
+  (h₀ : x = (∑ n in Finset.Icc (1 : ℕ) 44, Real.cos (n * π / 180)) / (∑ n in Finset.Icc (1 : ℕ) 44, Real.sin (n * π / 180))) :
+  Int.floor (100 * x) = 241 := sorry

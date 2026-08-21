@@ -1,0 +1,33 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_students_fieldtrip
+  (N : ℕ)
+  (h₀ : N < 50)
+  (h₁ : N % 8 = 5)
+  (h₂ : N % 6 = 3) :
+  N = 15 ∨ N = 39 := sorry
+
+theorem sum_of_possible_values :
+  15 + 39 = 66 := sorry
+
+
+FL2:
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Nat.Parity
+
+theorem sum_of_possible_N_eq_66 :
+  let S := {N : ℕ | N < 50 ∧ N % 8 = 5 ∧ N % 6 = 3} in
+  (∑ N in S, N) = 66 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_149 :
+  ∑ k in (Finset.filter (λ x => x % 8 = 5 ∧ x % 6 = 3) (Finset.range 50)), k = 66 := sorry

@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 6]
+errors details: ['Error on line 5, start column 8, end column 22: failed to synthesize\n  Fintype G\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.', 'Error on line 6, start column 22, end column 36: failed to synthesize\n  Fintype ↥H\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.']
+lean inference time: 1.70s

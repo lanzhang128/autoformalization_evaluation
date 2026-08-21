@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [9]
+errors details: ["Error on line 9, start column 0, end column None: unexpected end of input; expected ':=', 'where' or '|'"]
+lean inference time: 1.55s

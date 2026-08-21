@@ -1,0 +1,21 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_101 :
+  (17 * 18) % 4 = 2 := sorry
+
+
+FL2:
+theorem mod_4_residue_17_mul_18 : (17 * 18) % 4 = 2 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_101 :
+  (17 * 18) % 4 = 2 := sorry

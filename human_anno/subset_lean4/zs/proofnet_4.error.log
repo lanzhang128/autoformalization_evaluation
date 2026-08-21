@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4, 6, 11]
+errors details: ["Error on line 4, start column 5, end column 12: unknown namespace 'Complex'", "Error on line 6, start column 26, end column 31: unknown constant 'Unit'", 'Error on line 11, start column 21, end column None: expected token']
+lean inference time: 0.76s

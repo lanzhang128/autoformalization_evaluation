@@ -1,0 +1,44 @@
+FL1:
+import Mathlib
+
+open Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd
+open scoped BigOperators
+
+theorem exercise_6_1_14 (G : Type*) [Group G]
+  (hG : IsCyclic $ G ⧸ (center G)) :
+  center G = ⊤ :=sorry
+
+FL2:
+import GroupTheory.Group.Basic
+import GroupTheory.Subgroup.Basic
+import GroupTheory.QuotientGroup
+
+open Group
+
+variable (G : Type*) [Group G]
+
+def center (G : Type*) [Group G] : Subgroup G :=
+  { carrier := { z | ∀ g : G, z * g = g * z },
+    one_mem' := by simp,
+    mul_mem' := by
+      intros a b ha hb g
+      simp [ha g, hb g],
+    inv_mem' := by
+      intros a ha g
+      rw [←ha g]
+      simp }
+
+theorem cyclic_quotient_center_abelian (Z : Subgroup G) (hZ : Z = center G)
+  (hcyc : ∃ (x : G), Subgroup.map (QuotientGroup.mk' Z) (Subgroup.closure {x}) = ⊤) :
+  (∀ a b : G, a * b = b * a) ∧ (Z = ⊤) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Group
+
+theorem exercise_1_1_26 {G : Type*} [Group G]
+  (hZ : Z G) (hGZ_cyclic : Cyclic (G / hZ)) :
+  Abelian G ∧ G = hZ :=sorry

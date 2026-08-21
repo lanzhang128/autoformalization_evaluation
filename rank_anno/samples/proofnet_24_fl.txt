@@ -1,0 +1,27 @@
+FL1:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_32_3 {X : Type*} [TopologicalSpace X]
+  (hX : LocallyCompactSpace X) (hX' : T2Space X) :
+  RegularSpace X :=sorry
+
+FL2:
+import Mathlib.Topology.Separation
+
+theorem locallyCompactSpace_is_regular {X : Type*} [TopologicalSpace X] [LocallyCompactSpace X] [T2Space X] :
+  RegularSpace X :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_32_3 {X : Type*} [TopologicalSpace X]
+  (hX : LocallyCompactSpace X) (hH : HausdorffSpace X) :
+  RegularSpace X :=sorry

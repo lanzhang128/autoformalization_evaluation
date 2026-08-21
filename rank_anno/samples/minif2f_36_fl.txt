@@ -1,0 +1,29 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc12a_2020_p21
+  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 5 ∣ n ∧ Nat.lcm 5! n = 5 * Nat.gcd 10! n) :
+  S.card = 48 := sorry
+
+FL2:
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Nat.GCD
+import Mathlib.Data.Nat.Lattice
+
+theorem imo2022_q1_statement :
+  (Nat.card {n : ℕ | 0 < n ∧ 5 ∣ n ∧ Nat.lcm 120 n = 5 * Nat.gcd 3628800 n}) = 48 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_lcm_gcd_multiples
+  (n : ℕ)
+  (h₀ : n % 5 = 0) :
+  lcm (5!) n = 5 * gcd (10!) n → n ∈ {120 * i | i : ℕ, i ≤ 4} := sorry

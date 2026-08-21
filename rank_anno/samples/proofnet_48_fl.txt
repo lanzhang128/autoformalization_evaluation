@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open Function Fintype Subgroup
+
+theorem exercise_1_1_28 {G : Type*} [Group G] [Fintype G]
+  (hG : card G = p ^ n) {H : Subgroup G} (hH : card H = p ^ (n - 1)) :
+  Normal H :=sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+theorem exercise_2_11_22 {p : ℕ} {n : ℕ} {G : Type*} [Fintype G]
+  [Group G] (hp : Nat.Prime p) (hG : card G = p ^ n) {K : Subgroup G}
+  [Fintype K] (hK : card K = p ^ (n-1)) :
+  K.Normal :=sorry
+
+FL3:
+import Mathlib.GroupTheory.OrderOfElement
+import Mathlib.GroupTheory.Sylow
+
+variable {G : Type*} [Group G] {p n : ℕ} [hp : Fact p.Prime]
+
+theorem subgroup_of_order_p_pow_n_sub_one_normal
+  (hG : Fintype G) (hG_order : Fintype.card G = p ^ n)
+  (H : Subgroup G) (hH : Fintype.card H = p ^ (n - 1)) :
+  Normal H :=
+sorry

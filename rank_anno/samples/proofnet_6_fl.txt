@@ -1,0 +1,27 @@
+FL1:
+import Mathlib.Data.Rat.Basic
+import Mathlib.Data.Int.Basic
+
+theorem int_sum_of_rat_squares_is_sum_of_int_squares
+  (n : ℤ) (a b : ℚ) (h : n = a^2 + b^2) :
+  ∃ x y : ℤ, n = x^2 + y^2 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_8_3_4 {R : Type*} {n : ℤ} {r s : ℚ}
+  (h : r^2 + s^2 = n) :
+  ∃ a b : ℤ, a^2 + b^2 = n :=sorry
+
+FL3:
+import Mathlib
+
+open Int Rat
+
+theorem exercise_1_1_28 (n : ℤ) (h : ∃ (a b : ℚ), n = a^2 + b^2) :
+  ∃ (a b : ℤ), n = a^2 + b^2 :=sorry

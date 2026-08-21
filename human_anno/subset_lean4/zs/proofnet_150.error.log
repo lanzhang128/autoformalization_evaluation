@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4, 7]
+errors details: ["Error on line 4, start column 5, end column 8: unknown namespace 'Set'", "Error on line 7, start column 13, end column 14: unexpected token '*'; expected '}'"]
+lean inference time: 0.69s

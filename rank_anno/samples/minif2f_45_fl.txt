@@ -1,0 +1,20 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_202 :
+  (19^19 + 99^99) % 10 = 8 := sorry
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_102 :
+  (19^19 + 99^99) % 10 = 8 := sorry
+
+
+FL3:
+theorem units_digit_19_pow_19_add_99_pow_99_eq_8 : ((19^19 + 99^99) % 10) = 8 :=
+sorry

@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [3]
+errors details: ["Error on line 3, start column 71, end column 75: unexpected token '...'; expected term"]
+lean inference time: 4.06s

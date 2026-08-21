@@ -1,0 +1,38 @@
+FL1:
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Finset
+import Mathlib.Algebra.BigOperators.Basic
+
+open Finset
+open BigOperators
+
+theorem prod_eq_one_sum_ge_n {n : ℕ} {a : ℕ → ℝ}
+  (h_nonneg : ∀ i < n, 0 ≤ a i)
+  (h_prod : ∏ i in range n, a i = 1) :
+  ∑ i in range n, a i ≥ n :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem product_sum_inequality
+  (a : ℕ → ℝ)
+  (h₀ : ∀ i, a i ≥ 0)
+  (h₁ : ∏ i in Finset.range n, a i = 1) :
+  ∑ i in Finset.range n, a i ≥ n := sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem algebra_amgm_prod1toneq1_sum1tongeqn
+  (a : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : Finset.prod (Finset.range (n)) a = 1) :
+  Finset.sum (Finset.range (n)) a ≥ n := sorry

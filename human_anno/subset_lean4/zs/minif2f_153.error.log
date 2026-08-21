@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [2, 2, 3, 5]
+errors details: ["Error on line 2, start column 58, end column 67: unknown identifier 'real.cbrt'", "Error on line 2, start column 90, end column 99: unknown identifier 'real.cbrt'", "Error on line 3, start column 0, end column 5: unknown identifier 'begin'", "Error on line 5, start column 0, end column 3: invalid 'end', insufficient scopes"]
+lean inference time: 3.97s

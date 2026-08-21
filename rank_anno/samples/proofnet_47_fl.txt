@@ -1,0 +1,27 @@
+FL1:
+import Mathlib
+
+open Function Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_1_1_26 {G : Type*} [Group G] (x g : G) :
+  Order x = Order (g⁻¹ * x * g) :=sorry
+
+
+FL2:
+import Mathlib.GroupTheory.OrderOfElement
+
+variable {G : Type*} [Group G]
+
+theorem order_conjugate_eq_order (x g : G) : orderOf (g⁻¹ * x * g) = orderOf x :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_1_1_22a {G : Type*} [Group G] (x g : G) :
+  orderOf x = orderOf (g⁻¹ * x * g) :=sorry

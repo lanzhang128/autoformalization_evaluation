@@ -1,0 +1,27 @@
+FL1:
+theorem largest_of_three_consecutive_integers_with_product_720_is_10 :
+  ∃ a : ℤ, a * (a + 1) * (a + 2) = 720 ∧ a + 2 = 10 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_326
+  (n : ℕ)
+  (h₀ : (↑n - 1) * ↑n * (↑n + 1) = (720 : ℤ)) :
+  (n + 1) = 10 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem algebra_consecutive_integers_product
+  (a b c : ℤ)
+  (h₀ : a * b * c = 720)
+  (h₁ : a = b - 1)
+  (h₂ : b = c - 1) :
+  c = 10 := sorry

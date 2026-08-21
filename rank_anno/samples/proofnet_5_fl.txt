@@ -1,0 +1,33 @@
+FL1:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_9_4_2d {p : ℕ} (hp : p.Prime ∧ p > 2)
+  {f : Polynomial ℤ} (hf : f = (X + 2)^p):
+  Irreducible (∑ n in (f.support \ {0}), (f.coeff n : Polynomial ℤ) * X ^ (n-1) :
+  Polynomial ℤ) :=sorry
+
+FL2:
+import Mathlib
+
+open Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd
+open scoped BigOperators
+
+theorem exercise_11_4_1c {p : ℕ} (hp : Odd p) :
+  Irreducible ((x + 2) ^ p - 2 ^ p) :=sorry
+
+
+FL3:
+import Mathlib.Data.Polynomial.Basic
+import Mathlib.Data.Polynomial.Eval
+import Mathlib.RingTheory.Polynomial.Basic
+import Mathlib.RingTheory.Polynomial.Cyclotomic
+import Mathlib.RingTheory.Polynomial.GaussLemma
+
+open Polynomial
+
+theorem irreducible_of_odd_prime (p : ℕ) (hp : Nat.Prime p ∧ Odd p) :
+  Irreducible ((Polynomial.X + 2)^p - C (2^p) : Polynomial ℤ) :=
+sorry

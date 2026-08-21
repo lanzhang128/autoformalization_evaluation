@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [3]
+errors details: ['Error on line 3, start column 60, end column 63: failed to synthesize\n  Lattice ℂ\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.']
+lean inference time: 1.48s

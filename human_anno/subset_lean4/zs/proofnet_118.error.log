@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 9, 9]
+errors details: ['Error on line 5, start column 17, end column 31: failed to synthesize\n  Fintype G\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.', 'Error on line 9, start column 38, end column 58: invalid field notation, type is not of the form (C ...) where C is a constant\n  Sylow x G\nhas type\n  Type u_1', 'Error on line 9, start column 61, end column 84: invalid field notation, type is not of the form (C ...) where C is a constant\n  Sylow x G\nhas type\n  Type u_1']
+lean inference time: 1.75s

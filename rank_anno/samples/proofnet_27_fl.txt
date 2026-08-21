@@ -1,0 +1,28 @@
+FL1:
+import Mathlib.Data.Polynomial.RingDivision
+import Mathlib.RingTheory.Ideal.Operations
+
+open Polynomial Ideal
+
+theorem Zx_two_cap_x_eq_two_x :
+  (Ideal.span ({2} : Set (ℤ[X]))) ⊓ (Ideal.span ({X} : Set (ℤ[X]))) = Ideal.span ({2 * X} : Set (ℤ[X])) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd
+open scoped BigOperators
+
+theorem exercise_10_2_4 :
+  span ({2} : Set $ Polynomial ℤ) ⊓ (span {X}) =
+  span ({2 * X} : Set $ Polynomial ℤ) :=sorry
+
+FL3:
+import Mathlib
+
+open Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd
+open scoped BigOperators
+
+theorem exercise_11_4_1a : (2 : ℤ[X]).Intersect (X : ℤ[X]) = (2 * X : Ideal ℤ[X]) :=sorry

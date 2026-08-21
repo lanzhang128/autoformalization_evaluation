@@ -1,0 +1,26 @@
+FL1:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_3_4_1 (G : Type*) [CommGroup G] [IsSimpleGroup G] :
+    IsCyclic G ∧ ∃ G_fin : Fintype G, Nat.Prime (@card G G_fin) :=sorry
+
+FL2:
+import Mathlib.GroupTheory.SimpleGroup
+import Mathlib.GroupTheory.Abelianization
+import Mathlib.Data.ZMod.Basic
+
+theorem abelian_simple_group_is_cyclic_prime {G : Type*} [Group G] [IsSimpleGroup G] [CommGroup G] :
+  ∃ (p : ℕ) (hp : Nat.Prime p), Nonempty (G ≃+ Additive (ZMod p)) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Function Fintype Subgroup
+
+theorem exercise_1_1_28 {G : Type*} [Group G] [IsAbelian G]
+  (hG : SimpleGroup G) : ∃ (p : ℕ), Prime p ∧ G ≃ AddMonoid (Zmod p) :=sorry

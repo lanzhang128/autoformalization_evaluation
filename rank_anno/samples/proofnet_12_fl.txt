@@ -1,0 +1,26 @@
+FL1:
+import Mathlib
+
+open Complex Filter Function Metric Finset
+open scoped BigOperators Topology
+
+theorem exercise_3_3 (a : ℝ) (ha : 0 < a) :
+    Tendsto (λ y => ∫ x in -y..y, Real.cos x / (x ^ 2 + a ^ 2))
+    atTop (𝓝 (Real.pi * (Real.exp (-a) / a))) :=sorry
+
+FL2:
+import Mathlib.Analysis.SpecialFunctions.Integrals
+import Mathlib.Analysis.Fourier.Transform
+
+theorem integral_cos_over_xsq_add_asq (a : ℝ) (ha : 0 < a) :
+  ∫ x : ℝ, (Real.cos x) / (x^2 + a^2) = Real.pi * Real.exp (-a) / a :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Filter Real Function Topology
+
+theorem exercise_43_1 (a : ℝ) (ha : a > 0) :
+  (∫ x in (-∞:ℝ)^∞, cos x / (x^2 + a^2) ∂x) = π * (exp (-a) / a) :=sorry

@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 9]
+errors details: ["Error on line 5, start column 18, end column 19: unexpected token '*'; expected '}'", 'Error on line 9, start column 23, end column None: expected token']
+lean inference time: 0.70s

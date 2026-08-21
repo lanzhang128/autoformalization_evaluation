@@ -1,0 +1,24 @@
+FL1:
+theorem remainder_of_2n_plus_1_mod_7 {n : ℤ} (h : n % 7 = 3) : (2 * n + 1) % 7 = 0 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_370
+  (n : ℕ)
+  (h₀ : n % 7 = 3) :
+  (2 * n + 1) % 7 = 0 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_remainder_2nplus1
+  (n : ℕ)
+  (h₀ : n % 7 = 3) :
+  (2 * n + 1) % 7 = 0 := sorry

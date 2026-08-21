@@ -1,0 +1,27 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_7dvd2np1implies3dvdn
+  (n : ℕ)
+  (h₀ : 7 ∣ (2^n - 1)) :
+  3 ∣ n := sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem imo_1964_p1_1
+  (n : ℕ)
+  (h₀ : 7 ∣ (2^n - 1)) :
+  3 ∣ n := sorry
+
+FL3:
+import Mathlib.Data.Nat.Basic
+import Mathlib.Data.Nat.Prime
+
+theorem seven_dvd_two_pow_n_sub_one_imp_three_dvd_n {n : ℕ} (h : 7 ∣ 2^n - 1) : 3 ∣ n :=
+sorry

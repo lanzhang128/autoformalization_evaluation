@@ -1,0 +1,41 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem sadie_example
+  (m : ℕ)
+  (h₀ : m ≥ 2)
+  (a : ℕ)
+  (b : ℕ)
+  (h₁ : a ≠ 0)
+  (h₂ : b ≠ 0)
+  (h₃ : m % a ≠ 0)
+  (h₄ : m % b ≠ 0)
+  (h₅ : (2 + 3) % 7 = (2⁻¹ + 3⁻¹) % 7) :
+  (5⁻¹ % 7 - (2⁻¹ + 3⁻¹) % 7) = 1 := sorry
+
+
+FL2:
+import Mathlib.Data.ZMod.Basic
+
+theorem sadie_example :
+  let m := 7
+  let a := (2 : ZMod m)
+  let b := (3 : ZMod m)
+  let L := (a + b)⁻¹
+  let R := a⁻¹ + b⁻¹
+  (L.val - R.val : ℤ) = 1 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_668
+  (l r :  ZMod 7)
+  (h₀ : l = (2 + 3)⁻¹)
+  (h₁ : r = 2⁻¹ + 3⁻¹) :
+  l - r = 1 := sorry

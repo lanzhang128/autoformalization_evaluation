@@ -1,0 +1,24 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem algebra_sqineq_36azm9asqle36zsq
+  (z a : ℝ) :
+  36 * (a * z) - 9 * a^2 ≤ 36 * z^2 := sorry
+
+FL2:
+import Mathlib.Data.Real.Basic
+
+theorem real_ineq_36az_9a2_le_36z2 {a z : ℝ} : 36 * a * z - 9 * a ^ 2 ≤ 36 * z ^ 2 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem real_inequality
+  (a z : ℝ) :
+  36 * a * z - 9 * a^2 ≤ 36 * z^2 := sorry

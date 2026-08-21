@@ -1,0 +1,24 @@
+FL1:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_3_1_18 {G : Type*} [Group G] [Fintype G] (hG : card G = 132) :
+  ¬ SimpleGroup G :=sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_4_5_22 {G : Type*} [Fintype G] [Group G]
+  (hG : card G = 132) : ¬ IsSimpleGroup G :=sorry
+
+FL3:
+import Mathlib.GroupTheory.Sylow
+
+theorem group_order_132_not_simple {G : Type*} [Group G] (hG : Fintype.card G = 132) : ¬ SimpleGroup G :=
+sorry

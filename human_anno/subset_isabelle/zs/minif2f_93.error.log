@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4, 9]
+errors details: ["Error on line 4, start offset 39, end offset 46: Type unification failed: No type arity int :: inverse\n\nType error in application: incompatible operand type\n\nOperator:  (/) :: ??'a \\<Rightarrow> ??'a \\<Rightarrow> ??'a\nOperand:   n :: int\n", 'Error on line 9, start offset 199, end offset 204: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 0.93s

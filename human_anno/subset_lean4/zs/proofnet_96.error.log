@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [6]
+errors details: ["Error on line 6, start column 33, end column 35: unexpected token '↔'; expected ':=', 'where' or '|'"]
+lean inference time: 0.99s

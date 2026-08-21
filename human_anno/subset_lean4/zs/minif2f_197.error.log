@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4]
+errors details: ["Error on line 4, start column 2, end column 64: unknown constant 'Nat.digit'"]
+lean inference time: 1.53s

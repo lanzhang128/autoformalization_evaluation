@@ -1,0 +1,41 @@
+FL1:
+import Mathlib.Topology.Instances.Real
+import Mathlib.Data.Real.Basic
+
+def fn (n : ℕ) (x : ℝ) : ℝ := x ^ n
+
+theorem fn_pointwise_converges_on_unit_interval :
+  ∀ x ∈ Set.Icc (0 : ℝ) 1, ∃ l : ℝ, Filter.Tendsto (λ n => fn n x) Filter.atTop (nhds l) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Function Filter Topology
+
+namespace Exercise
+
+variable {X : Type*} [TopologicalSpace X]
+
+/-- Define \( f_n : [0,1] \to \mathbb{R} \) by the equation \( f_n(x) = x^n \). -/
+def fn (x : X) (n : ℕ) : ℝ := x ^ n
+
+/-- Show that the sequence \( (f_n(x)) \) converges for each \( x \in [0,1] \). -/
+theorem convergence_of_fn (x : X) (hx : x ∈ Icc 0 1) : Convergent (λ n : ℕ, fn x n) :=sorry
+
+end Exercise
+
+
+FL3:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped Topology
+
+abbrev I : Set ℝ := Icc 0 1
+
+theorem exercise_21_6a
+  (f : ℕ → I → ℝ )
+  (h : ∀ x n, f n x = x ^ n) :
+  ∀ x, ∃ y, Tendsto (λ n => f n x) atTop (𝓝 y) :=sorry

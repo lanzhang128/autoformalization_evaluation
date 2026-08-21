@@ -1,0 +1,24 @@
+FL1:
+import Mathlib.Data.Complex.Basic
+
+theorem complex_identity (e r : ℂ) : 2*e*r + e^2 + r^2 = (-r + -e)^2 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem algebra_manipexpr_2erprsqpesqeqnrpnesq
+  (e r : ℂ) :
+  2 * (e * r) + (e^2 + r^2) = (-r + (-e))^2 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Complex Nat Topology
+
+theorem complex_algebra_identity
+  (e r : ℂ) :
+  2 * e * r + e^2 + r^2 = (-r + (-e))^2 := sorry

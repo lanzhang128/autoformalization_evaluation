@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [3, 4, 5, 9, 8]
+errors details: ["Error on line 3, start column 18, end column 19: unexpected token '*'; expected '}'", "Error on line 4, start column 18, end column 19: unexpected token '*'; expected '}'", "Error on line 5, start column 14, end column 33: unknown constant 'Unit'", 'Error on line 9, start column 2, end column None: expected token', "Error on line 8, start column 2, end column 15: unknown constant 'Unit'"]
+lean inference time: 0.64s

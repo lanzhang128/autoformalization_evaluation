@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 10]
+errors details: ["Error on line 5, start column 5, end column 8: unknown namespace 'Set'", 'Error on line 10, start column 16, end column None: expected token']
+lean inference time: 0.63s

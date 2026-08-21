@@ -1,0 +1,32 @@
+FL1:
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.Calculus.Deriv
+
+open Real
+
+theorem min_value_frac_sin :
+  ∃ x₀, 0 < x₀ ∧ x₀ < π ∧
+    (∀ x, 0 < x ∧ x < π → (9 * x^2 * (sin x)^2 + 4) / (x * sin x) ≥ 12) ∧
+    (9 * x₀^2 * (sin x₀)^2 + 4) / (x₀ * sin x₀) = 12 :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_calculus_10 :
+  min (continuous_on (λ x : Icc 0 π, (9 * x^2 * sin x^2 + 4) / (x * sin x))) (Icc 0 π \ {0}) = 12 := sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+-- Error: Real.pi
+-- theorem aime_1983_p9
+--   (x : ℝ)
+--   (h₀ : 0 < x ∧ x < Real.pi) :
+--   12 ≤ ((9 * (x^2 * (Real.sin x)^2)) + 4) / (x * Real.sin x) := sorry

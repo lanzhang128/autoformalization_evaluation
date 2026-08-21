@@ -1,0 +1,29 @@
+FL1:
+import Mathlib.GroupTheory.SpecificGroups.Symmetric
+import Mathlib.GroupTheory.GroupAction.Basic
+
+theorem nonabelian_group_order_six_iso_S3 {G : Type*} [Group G] [Fintype G] (hG : Fintype.card G = 6) (hG' : ¬ CommGroup G) :
+  Nonempty (G ≃* Sym 3) :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Function Fintype Subgroup Set Polynomial Ideal
+open scoped BigOperators
+
+theorem exercise_1_1_26 {G : Type*} [Group G]
+  (hG : NonAbelian G) (hG_order : # G = 6) :
+  G ≃ G₃ :=sorry
+
+
+FL3:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+def exercise_2_5_37 (G : Type*) [Group G] [Fintype G]
+  (hG : card G = 6) (hG' : IsEmpty (CommGroup G)) :
+  G ≃* Equiv.Perm (Fin 3) :=sorry

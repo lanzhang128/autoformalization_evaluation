@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [7]
+errors details: ["Error on line 7, start column 5, end column 7: unexpected token '('; expected '}'"]
+lean inference time: 0.68s

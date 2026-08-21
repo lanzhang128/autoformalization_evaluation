@@ -1,0 +1,37 @@
+FL1:
+import Mathlib
+
+open Fintype Complex Polynomial LinearMap FiniteDimensional Module Module.End
+open scoped BigOperators
+
+theorem exercise_3_1 {F V : Type*}
+  [AddCommGroup V] [Field F] [Module F V] [FiniteDimensional F V]
+  (T : V →ₗ[F] V) (hT : finrank F V = 1) :
+  ∃ c : F, ∀ v : V, T v = c • v :=sorry
+
+FL2:
+import Mathlib.Algebra.Module.Basic
+import Mathlib.LinearAlgebra.VectorSpace
+import Mathlib.LinearAlgebra.Basis
+
+namespace LinearMap
+
+variable {F : Type*} [Field F] {V : Type*} [AddCommGroup V] [Module F V]
+
+theorem exercise_18_1 (V : Type*) [AddCommGroup V] [Module F V] (hV : Dim F V = 1)
+  (T : LinearMap V V) : ∃ a : F, ∀ v : V, T v = a • v :=sorry
+
+end LinearMap
+
+
+FL3:
+import LinearAlgebra.Basic
+
+variable {F : Type*} [Field F]
+variable {V : Type*} [AddCommGroup V] [Module F V]
+
+theorem linear_map_one_dim_mul_scalar
+  (h : FiniteDimensional.finrank F V = 1)
+  (T : V →ₗ[F] V) :
+  ∃ a : F, ∀ v : V, T v = a • v :=
+sorry

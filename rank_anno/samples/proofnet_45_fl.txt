@@ -1,0 +1,34 @@
+FL1:
+import Mathlib.Analysis.Convex.Function
+import Mathlib.Topology.ContinuousFunction.Basic
+
+variable {a b : ℝ} (f : ℝ → ℝ)
+
+theorem midpoint_convex_of_continuous
+  (hcont : ContinuousOn f (Set.Ioo a b))
+  (hmid : ∀ x y ∈ Set.Ioo a b, f ((x + y) / 2) ≤ (f x + f y) / 2) :
+  ConvexOn (Set.Ioo a b) f :=
+sorry
+
+
+FL2:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_4_24 {f : ℝ → ℝ}
+  (hf : Continuous f) (a b : ℝ) (hab : a < b)
+  (h : ∀ x y : ℝ, a < x → x < b → a < y → y < b → f ((x + y) / 2) ≤ (f x + f y) / 2) :
+  ConvexOn ℝ (Set.Ioo a b) f :=sorry
+
+FL3:
+import Mathlib
+
+open Function Set TopologicalSpace
+open scoped Topology
+
+theorem exercise_1_1_28 {α : Type*} [LinearOrderedField α] {f : α → ℝ}
+  (hf : Continuous f)
+  (h : ∀ x y, x < y → x ∈ Ioo a b → y ∈ Ioo a b → f ((x + y) / 2) ≤ (f x + f y) / 2) :
+  ConvexOn f (Ioo a b) :=sorry

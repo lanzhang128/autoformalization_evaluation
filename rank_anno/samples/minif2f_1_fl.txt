@@ -1,0 +1,36 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_last_digit_ab
+  (a b : ℤ)
+  (h₀ : a ≥ b)
+  (h₁ : a + b ≡ 2 [mod 10])
+  (h₂ : 2 * a + b ≡ 1 [mod 10]) :
+  a - b ≡ 6 [mod 10] := sorry
+
+
+FL2:
+import Mathlib.Data.Int.Basic
+import Mathlib.Data.ZMod.Basic
+
+theorem last_digit_a_sub_b_is_6
+  (a b : ℤ) (h : a ≥ b)
+  (h1 : (a + b : ZMod 10) = 2)
+  (h2 : (2 * a + b : ZMod 10) = 1) :
+  ((a - b : ZMod 10) = 6) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_110
+  (a b : ℕ)
+  (h₀ : 0 < a ∧ 0 < b ∧ b ≤ a)
+  (h₁ : (a + b) % 10 = 2)
+  (h₂ : (2 * a + b) % 10 = 1) :
+  (a - b) % 10 = 6 := sorry

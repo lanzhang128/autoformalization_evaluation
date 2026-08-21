@@ -1,0 +1,30 @@
+FL1:
+import Mathlib.LinearAlgebra.Submodule.Basic
+
+variable {K : Type*} [Field K]
+variable {V : Type*} [AddCommGroup V] [Module K V]
+variable (𝒮 : Set (Submodule K V))
+
+theorem intersection_of_subspaces_is_subspace :
+  Submodule K V :=
+  ⋂₀ 𝒮
+
+
+FL2:
+import Mathlib
+
+open Fintype Complex Polynomial LinearMap FiniteDimensional Module Module.End
+open scoped BigOperators
+
+theorem exercise_1_8 {F V : Type*} [AddCommGroup V] [Field F]
+  [Module F V] {ι : Type*} (u : ι → Submodule F V) :
+  ∃ U : Submodule F V, (⋂ (i : ι), (u i).carrier) = ↑U :=sorry
+
+FL3:
+import Mathlib
+
+open Set VectorSpace
+
+theorem exercise_1_5 {V : Type*} [VectorSpace V ℝ]
+  (S : Set (Subspace V)) :
+  Subspace V (⋂₀ S) :=sorry

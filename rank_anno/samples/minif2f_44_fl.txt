@@ -1,0 +1,27 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_largest_n_for_15div942fact
+  (n : ℕ) :
+  (∀ m ∈ Finset.range 942, 15 ^ n ∣ m!) →
+  n = 233 := sorry
+
+
+FL2:
+import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.Data.Nat.Prime
+
+theorem largest_n_factorial_divisible :
+  Nat.findGreatest (λ n => 15^n ∣ Nat.factorial 942) (942) = 233 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_43 :
+  IsGreatest {n : ℕ | 15^n ∣ 942! } 233 := sorry

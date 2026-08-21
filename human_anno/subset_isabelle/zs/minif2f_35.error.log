@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 8]
+errors details: ['Error on line 5, start offset 40, end offset 50: Extra variables on rhs: "seq"\nThe error(s) above occurred in definition:\n"seq n \\<equiv>\n if n = 1 then 4\n else if n = 2 then 7 else (seq (n - 1) + seq (n - 2)) mod 10"', 'Error on line 8, start offset 168, end offset 178: Extra variables on rhs: "seq"\nThe error(s) above occurred in definition:\n"S n \\<equiv> sum seq {1..n}"']
+isabelle inference time: 0.95s

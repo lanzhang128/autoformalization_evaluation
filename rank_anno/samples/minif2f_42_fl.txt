@@ -1,0 +1,24 @@
+FL1:
+theorem cakewalk_final_step :
+  ((1 + 139 - 1) % 11 + 1) = 7 :=
+by norm_num
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_200 :
+  139 % 11 = 7 := sorry
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem cakewalk_step
+  (total_steps : ℕ := 139)
+  (step_size : ℕ := 11)
+  (first_step : ℕ := 1) :
+  (total_steps % step_size + first_step - 1) % step_size = 7 := sorry

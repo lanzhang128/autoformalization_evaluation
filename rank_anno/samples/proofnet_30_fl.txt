@@ -1,0 +1,33 @@
+FL1:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_5_4 {n : ℕ}
+  (C : ℕ → ℝ)
+  (hC : ∑ i in (range (n + 1)), (C i) / (i + 1) = 0) :
+  ∃ x, x ∈ (Set.Icc (0 : ℝ) 1) ∧ ∑ i in range (n + 1), (C i) * (x^i) = 0 :=sorry
+
+FL2:
+import Mathlib
+
+open Function
+
+theorem exercise_6_3_1 (C : Fin (n + 1) → ℝ)
+  (h : C[0] + C[1]/2 + C[2]/3 + ··· + C[n-1]/n + C[n]/(n+1) = 0) :
+  ∃ x : ℝ, 0 < x ∧ x < 1 ∧ C[0] + C[1]*x + C[2]*x^2 + ··· + C[n-1]*x^(n-1) + C[n]*x^n = 0 :=sorry
+
+
+FL3:
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Polynomial.Basic
+import Mathlib.Analysis.SpecialFunctions.Pow
+
+open Polynomial
+
+theorem exists_root_between_zero_one
+  {n : ℕ} {C : Fin (n + 1) → ℝ}
+  (h : (Finset.range (n + 1)).sum (λ k => C k / (k + 1)) = 0) :
+  ∃ x ∈ Set.Ioo (0 : ℝ) 1, (∑ k in Finset.range (n + 1), C k * x^k) = 0 :=
+sorry

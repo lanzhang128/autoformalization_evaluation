@@ -1,0 +1,27 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc12a_2009_p5
+  (x : ℝ)
+  (h₀ : x^3 - (x + 1) * (x - 1) * x = 5) :
+  x^3 = 125 := sorry
+
+FL2:
+import Mathlib.Data.Nat.Basic
+
+theorem cube_volume_problem :
+  ∃ (x : ℕ), (x + 1) * (x - 1) * x = x ^ 3 - 5 ∧ x ^ 3 = 125 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc10a_2002_p18
+  (n : ℕ)
+  (h₀ : n ≠ 0) :
+  n^3 - 5 = (n - 1) * n * (n + 1) := sorry

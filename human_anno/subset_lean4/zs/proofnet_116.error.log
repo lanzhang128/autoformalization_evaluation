@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [6, 7]
+errors details: ['Error on line 6, start column 8, end column 21: failed to synthesize\n  Membership (Subgroup G) (Type u_1)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.', 'Error on line 7, start column 2, end column 15: failed to synthesize\n  Membership (Subgroup G) (Type u_1)\n\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.']
+lean inference time: 1.70s

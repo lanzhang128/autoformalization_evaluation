@@ -1,0 +1,45 @@
+FL1:
+import Mathlib
+
+open Function Topology Filter Real
+
+variable {f : ℝ → ℝ}
+
+theorem exercise_5_6
+  (hf1 : ContinuousOn f (Ici 0))
+  (hf2 : DifferentiableOn (Ioi 0) f)
+  (hf3 : f 0 = 0)
+  (hf4 : Monotone (fun x => f x)) :
+  Monotone (fun x => f x / x : Ioi 0 → ℝ) :=sorry
+
+
+FL2:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_5_6
+  {f : ℝ → ℝ}
+  (hf1 : Continuous f)
+  (hf2 : ∀ x, DifferentiableAt ℝ f x)
+  (hf3 : f 0 = 0)
+  (hf4 : Monotone (deriv f)) :
+  MonotoneOn (λ x => f x / x) (Set.Ioi 0) :=sorry
+
+FL3:
+import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.Analysis.SpecialFunctions.Pow
+
+open Set
+
+variable {f : ℝ → ℝ}
+
+theorem monotone_of_deriv_monotone
+  (h_cont : ContinuousOn f (Ici 0))
+  (h_deriv : ∀ x > 0, HasDerivAt f (deriv f x) x)
+  (h_f0 : f 0 = 0)
+  (h_deriv_mono : MonotoneOn (deriv f) (Ioi 0)) :
+  MonotoneOn (λ x => f x / x) (Ioi 0) :=
+sorry

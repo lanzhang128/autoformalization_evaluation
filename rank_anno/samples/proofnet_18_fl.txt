@@ -1,0 +1,40 @@
+FL1:
+import Mathlib
+
+open Filter Set TopologicalSpace
+open scoped BigOperators
+
+theorem exercise_3_28 {α : Type*} [LinearOrderedCommSemiring α] [Archimedean α]
+  (a : ℕ → α) (h : ConvergentSeries a)
+  (b : ℕ → α) (hb : Monotone b ∧ Bounded b) :
+  ConvergentSeries (a *ₜ b) :=sorry
+
+
+FL2:
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Real.Sequence
+import Mathlib.Topology.Algebra.Order.MonotoneContinuity
+
+open Filter
+
+theorem summable_series_mul_monotone_bounded
+  {a b : ℕ → ℝ}
+  (ha : Summable a)
+  (hb_mono : Monotone b ∨ Antitone b)
+  (hb_bdd : BddAbove (Set.range b) ∧ BddBelow (Set.range b)) :
+  Summable (λ n => a n * b n) :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_3_8
+  (a b : ℕ → ℝ)
+  (h1 : ∃ y, (Tendsto (λ n => (∑ i in (range n), a i)) atTop (𝓝 y)))
+  (h2 : Monotone b)
+  (h3 : Bornology.IsBounded (Set.range b)) :
+  ∃ y, Tendsto (λ n => (∑ i in (range n), (a i) * (b i))) atTop (𝓝 y) :=sorry

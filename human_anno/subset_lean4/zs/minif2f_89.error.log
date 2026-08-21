@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [7]
+errors details: ['Error on line 7, start column 13, end column None: expected token']
+lean inference time: 0.69s

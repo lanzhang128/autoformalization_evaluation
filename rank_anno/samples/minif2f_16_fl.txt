@@ -1,0 +1,38 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc12b_2020_p5
+  (a b : ℕ)
+  (h₀ : (5 : ℚ)/8 * b = 2/3 * a + 7)
+  (h₁ : (b : ℚ) - 5/8 * b = (a - 2/3 * a) + 7) :
+  a = 42 := sorry
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem amc10a_2002_p23
+  (a b : ℕ)
+  (h₀ : a ≠ 0)
+  (h₁ : b ≠ 0)
+  (h₂ : a * 2 / 3 = b * 5 / 8)
+  (h₃ : b - a = 14) :
+  a = 42 := sorry
+
+
+FL3:
+import Mathlib.Data.Rat.Basic
+import Mathlib.Data.Nat.Basic
+
+theorem basketball_league_A_games :
+  ∃ (n : ℕ), 
+    (∃ (m : ℕ), m = (2 * n) / 3 ∧ m ≤ n) ∧
+    (∃ (k : ℕ), k = (5 * (n + 14)) / 8 ∧ k ≤ n + 14) ∧
+    ((5 * (n + 14)) / 8 = (2 * n) / 3 + 7) ∧
+    ((n + 14) - (5 * (n + 14)) / 8 = n - (2 * n) / 3 + 7) ∧
+    n = 42
+:=
+sorry

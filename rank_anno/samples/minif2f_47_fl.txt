@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem function_composition_value
+  (p : ℝ → ℝ)
+  (q : ℝ → ℝ)
+  (h₀ : p x = 2 - x^2)
+  (h₁ : q x = 6 / x) :
+  p (q 2) = -7 := sorry
+
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_algebra_35
+  (p q : ℝ → ℝ)
+  (h₀ : ∀ x, p x = 2 - x^2)
+  (h₁ : ∀ x, x ≠ 0 -> q x = 6 / x) :
+  p (q 2) = -7 := sorry
+
+FL3:
+def p (x : ℝ) : ℝ := 2 - x^2
+def q (x : ℝ) : ℝ := 6 / x
+
+theorem pq2_eq_neg7 : p (q 2) = -7 :=
+by
+  simp [p, q]
+  norm_num

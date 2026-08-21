@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem mathd_numbertheory_780
+  (m x : ℕ)
+  (h₀ : 10 ≤ m)
+  (h₁ : m ≤ 99)
+  (h₂ : (6 * x) % m = 1)
+  (h₃ : (x - 6^2) % m = 0) :
+  m = 43 := sorry
+
+FL2:
+import Mathlib
+
+open BigOperators Real Nat Topology
+
+theorem numbertheory_modinv_equivalence
+  (m : ℕ)
+  (h₀ : 10 ≤ m ∧ m ≤ 99)
+  (h₁ : InvMod.exists m 6)
+  (h₂ : InvMod.val m 6 ≡ 6^2 [mod m]) :
+  m = 43 := sorry
+
+
+FL3:
+import Mathlib.Data.Nat.Prime
+import Mathlib.Data.ZMod.Basic
+
+theorem exists_unique_two_digit_m : ∃! (m : ℕ), 10 ≤ m ∧ m < 100 ∧ Nat.Coprime 6 m ∧ (6 : ZMod m)⁻¹ = (6^2 : ZMod m) ∧ m = 43 :=
+sorry

@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [4, 6, 10]
+errors details: ["Error on line 4, start column 5, end column 9: unknown namespace 'Real'", "Error on line 6, start column 18, end column 19: unexpected token '*'; expected '}'", 'Error on line 10, start column 2, end column None: expected token']
+lean inference time: 0.67s

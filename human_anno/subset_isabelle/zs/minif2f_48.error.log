@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 13]
+errors details: ['Error on line 5, start offset 40, end offset 45: Extra variables on rhs: "d"\nThe error(s) above occurred in definition:\n"a \\<equiv> \\<lambda>n. p + (n - 1) * d"', 'Error on line 13, start offset 250, end offset 255: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 1.46s

@@ -1,0 +1,51 @@
+FL1:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_5_2 {a b : ℝ}
+  {f g : ℝ → ℝ} (hf : ∀ x ∈ Set.Ioo a b, deriv f x > 0)
+  (hg : g = f⁻¹)
+  (hg_diff : DifferentiableOn ℝ g (Set.Ioo a b)) :
+  DifferentiableOn ℝ g (Set.Ioo a b) ∧
+  ∀ x ∈ Set.Ioo a b, deriv g x = 1 / deriv f x :=sorry
+
+FL2:
+import Mathlib
+
+open Function Fintype Subgroup Ideal
+open scoped Topology
+
+theorem exercise_5_8
+  {f g : ℝ → ℝ}
+  (hf1 : ∀ x ∈ Ioi a, Ioo a b ⊆ Ioo x b → DifferentiableAt ℝ f x)
+  (hf2 : ∀ x ∈ Ioi a, Ioo a b ⊆ Ioo x b → 0 < fderiv f x)
+  (hg : g = inverseFunction f) :
+  -- Part 1: f is strictly increasing in (a, b)
+  ∀ x y ∈ Ioo a b, x < y → f x < f y ∧
+  -- Part 2: g is differentiable
+  DifferentiableAt ℝ g (f x) ∧
+  -- Part 3: g'(f(x)) = 1 / f'(x)
+  gderiv g (f x) = (1 : ℝ) / fderiv f x :=sorry
+
+
+FL3:
+import Mathlib.Analysis.Calculus.Deriv.Basic
+import Mathlib.Analysis.Calculus.Inverse
+
+variable {a b : ℝ} {f : ℝ → ℝ}
+
+theorem strict_mono_of_deriv_pos (h : ∀ x ∈ Set.Ioo a b, 0 < deriv f x) :
+  StrictMonoOn f (Set.Ioo a b) :=
+sorry
+
+theorem inverse_deriv
+  (h₁ : ∀ x ∈ Set.Ioo a b, 0 < deriv f x)
+  (h₂ : ContinuousOn f (Set.Ioo a b))
+  (h₃ : ∀ x ∈ Set.Ioo a b, DifferentiableAt ℝ f x)
+  (h₄ : Function.InjectiveOn f (Set.Ioo a b)) :
+  ∀ x ∈ Set.Ioo a b,
+    DifferentiableAt ℝ (Function.invFunOn f (Set.Ioo a b)) (f x) ∧
+    deriv (Function.invFunOn f (Set.Ioo a b)) (f x) = 1 / deriv f x :=
+sorry

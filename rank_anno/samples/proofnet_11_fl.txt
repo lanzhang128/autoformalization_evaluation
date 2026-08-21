@@ -1,0 +1,30 @@
+FL1:
+import Mathlib
+
+open Vector Space
+
+theorem exercise_1_5 (k : ℕ) (x : ℜ ^ k) (hk : k ≥ 2) :
+  ∃ y : ℜ ^ k, y ≠ 0 ∧ x • y = 0 :=sorry
+
+
+FL2:
+import Mathlib.Data.Real.Basic
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.LinearAlgebra.FinInnerProduct
+
+theorem exists_nonzero_orthogonal_vector {k : ℕ} (hk : k ≥ 2) (x : Fin k → ℝ) :
+  ∃ (y : Fin k → ℝ), y ≠ 0 ∧ (∑ i, x i * y i) = 0 :=
+sorry
+
+
+FL3:
+import Mathlib
+
+open Topology Filter Real Complex TopologicalSpace Finset
+open scoped BigOperators
+
+theorem exercise_1_18a
+  (n : ℕ)
+  (h : n > 1)
+  (x : EuclideanSpace ℝ (Fin n)) -- R^n
+  : ∃ (y : EuclideanSpace ℝ (Fin n)), y ≠ 0 ∧ (inner x y) = (0 : ℝ) :=sorry

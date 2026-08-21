@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [5, 6, 7]
+errors details: ['Error on line 5, start offset 74, end offset 79: Outer syntax error\\<^here>: command expected,\nbut keyword ::\\<^here> was found', 'Error on line 6, start offset 113, end offset 114: Outer syntax error\\<^here>: command expected,\nbut natural number 0\\<^here> was found', 'Error on line 7, start offset 191, end offset 196: Bad context for command "sorry"\\<^here> -- using reset state']
+isabelle inference time: 1.47s

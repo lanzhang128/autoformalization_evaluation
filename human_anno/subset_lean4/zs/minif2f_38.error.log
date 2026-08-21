@@ -1,0 +1,4 @@
+logical validity: False
+error lines: [32]
+errors details: ['Error on line 32, start column 52, end column None: unexpected end of input']
+lean inference time: 1.52s

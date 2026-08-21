@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open Ideal
+
+theorem exercise_11_4_1c {R : Type*} [Ring R] (M : Ideal R)
+  (h : ∀ x : R, x ∉ M → IsUnit x) :
+  IsMaximalIdeal M ∧ ∀ N : Ideal R, IsMaximalIdeal N → M = N :=sorry
+
+
+FL2:
+import Mathlib
+
+open Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd
+open scoped BigOperators
+
+theorem exercise_10_7_10 {R : Type*} [Ring R]
+  (M : Ideal R) (hM : ∀ (x : R), x ∉ M → IsUnit x)
+  (hProper : ∃ x : R, x ∉ M) :
+  IsMaximal M ∧ ∀ (N : Ideal R), IsMaximal N → N = M :=sorry
+
+FL3:
+import Mathlib.Algebra.Ring.Basic
+import Mathlib.RingTheory.Ideal.Basic
+import Mathlib.RingTheory.Ideal.Operations
+
+variable {R : Type*} [CommRing R] (M : Ideal R)
+
+theorem unique_maximal_of_nonmem_unit
+  (h : ∀ x : R, x ∉ M → IsUnit x) :
+  (Ideal.IsMaximal M) ∧ (∀ N : Ideal R, Ideal.IsMaximal N → N = M) :=
+sorry

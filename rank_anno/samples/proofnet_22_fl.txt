@@ -1,0 +1,32 @@
+FL1:
+import Mathlib
+
+open Function
+
+theorem exercise_1_1_28 {G : Type*} [Group G] [Abelian G]
+  (hm : ∃ g : G, Order g = Some m)
+  (hn : ∃ h : G, Order h = Some n)
+  (hn_prime : RelativelyPrime m n) :
+  ∃ k : G, Order k = Some (m * n) :=sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+theorem exercise_2_6_15 {G : Type*} [CommGroup G] {m n : ℕ}
+  (hm : ∃ (g : G), orderOf g = m)
+  (hn : ∃ (g : G), orderOf g = n)
+  (hmn : m.Coprime n) :
+  ∃ (g : G), orderOf g = m * n :=sorry
+
+FL3:
+import Mathlib.GroupTheory.OrderOfElement
+import Mathlib.GroupTheory.Perm.Cycle.Type
+
+theorem abelian_group_element_order_coprime {G : Type*} [Group G] [CommGroup G]
+  {m n : ℕ} (hm : ∃ x : G, x.order = m) (hn : ∃ y : G, y.order = n) (h_coprime : Nat.Coprime m n) :
+  ∃ z : G, z.order = m * n :=
+sorry

@@ -1,0 +1,29 @@
+FL1:
+import Mathlib
+
+open Nat
+
+theorem exercise_1_5 (p : Nat) (hp : Odd p) (eq : (1 + ∑ i in Finset.range (p - 1), 1 / (i + 1)) = a / b) :
+  p ∣ a :=sorry
+
+
+FL2:
+import Mathlib
+
+open Fintype Set Real Ideal Polynomial
+open scoped BigOperators
+
+theorem exercise_4_2_9 {p : ℕ} (hp : Nat.Prime p) (hp1 : Odd p) :
+  ∃ (a b : ℤ), (a / b : ℚ) = ∑ i in Finset.range p, 1 / (i + 1) → ↑p ∣ a :=sorry
+
+FL3:
+import Mathlib.Data.Nat.Prime
+import Mathlib.Data.Rat.Basic
+import Mathlib.Data.Int.Basic
+
+theorem odd_prime_harmonic_sum_num_divisible
+  (p : ℕ) (hp : Nat.Prime p) (hp_odd : p ≠ 2) :
+  let S := (Finset.range (p)).filter (fun n => n ≠ 0)
+  let sum := (S.sum (fun k => (1 : ℚ) / k))
+  ∃ (a b : ℤ), sum = a / b ∧ Int.gcd a b = 1 ∧ ↑p ∣ a :=
+sorry
